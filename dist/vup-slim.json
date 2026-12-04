@@ -2807,6 +2807,12 @@
     "room": 51191,
     "group_name": "ChaosLiveSprout"
   },
+  "910547": {
+    "name": "佐倉双夜",
+    "type": "vtuber",
+    "room": 505843,
+    "group_name": ""
+  },
   "915387": {
     "name": "菲蕾嘉",
     "type": "vtuber",
@@ -4637,6 +4643,12 @@
     "room": 22746200,
     "group_name": ""
   },
+  "2528735": {
+    "name": "黑手文和",
+    "type": "vtuber",
+    "room": 14851879,
+    "group_name": ""
+  },
   "2542009": {
     "name": "摸鱼拾柒柒",
     "type": "vtuber",
@@ -5291,6 +5303,12 @@
     "room": 73887,
     "group_name": ""
   },
+  "3115540": {
+    "name": "酱油油Yulia",
+    "type": "vtuber",
+    "room": 9212987,
+    "group_name": ""
+  },
   "3146143": {
     "name": "五仁Azuria-",
     "type": "vtuber",
@@ -5883,6 +5901,12 @@
     "name": "小丑Chimera",
     "type": "vtuber",
     "room": 1156849,
+    "group_name": ""
+  },
+  "3760969": {
+    "name": "妹红星音_Channel",
+    "type": "vtuber",
+    "room": 329387,
     "group_name": ""
   },
   "3774410": {
@@ -7079,6 +7103,12 @@
     "room": 2064239,
     "group_name": ""
   },
+  "5684520": {
+    "name": "小鸠公主大魔王",
+    "type": "vtuber",
+    "room": 917056,
+    "group_name": ""
+  },
   "5691531": {
     "name": "草莓兔兔卷tu",
     "type": "vtuber",
@@ -8147,6 +8177,12 @@
     "room": 895206,
     "group_name": ""
   },
+  "7879659": {
+    "name": "小野彪",
+    "type": "vtuber",
+    "room": 3069573,
+    "group_name": ""
+  },
   "7899626": {
     "name": "HyouKoki",
     "type": "vtuber",
@@ -8867,6 +8903,12 @@
     "room": 3191058,
     "group_name": ""
   },
+  "9113589": {
+    "name": "孤独黑猫KuroNeko",
+    "type": "vtuber",
+    "room": 3516462,
+    "group_name": ""
+  },
   "9125534": {
     "name": "桃沢Yuria",
     "type": "vtuber",
@@ -9057,6 +9099,12 @@
     "name": "白澤みづき",
     "type": "vtuber",
     "room": 5241022,
+    "group_name": ""
+  },
+  "9597086": {
+    "name": "百啾就啾啾",
+    "type": "vtuber",
+    "room": 12131874,
     "group_name": ""
   },
   "9604802": {
@@ -12515,6 +12563,12 @@
     "room": 2145549,
     "group_name": ""
   },
+  "21156552": {
+    "name": "罐头CANdream",
+    "type": "vtuber",
+    "room": 75205,
+    "group_name": ""
+  },
   "21191392": {
     "name": "法娜Fyna",
     "type": "vtuber",
@@ -13265,6 +13319,12 @@
     "room": 324154,
     "group_name": ""
   },
+  "24528433": {
+    "name": "Koshkaaa",
+    "type": "vtuber",
+    "room": 8168071,
+    "group_name": ""
+  },
   "24569235": {
     "name": "文艺VeneE",
     "type": "vtuber",
@@ -13617,6 +13677,12 @@
     "name": "鹿子kanoco",
     "type": "vtuber",
     "room": 360169,
+    "group_name": ""
+  },
+  "26578128": {
+    "name": "泱泱keiko",
+    "type": "vtuber",
+    "room": 4646239,
     "group_name": ""
   },
   "26613467": {
@@ -16085,6 +16151,12 @@
     "room": 26484209,
     "group_name": ""
   },
+  "65244998": {
+    "name": "晚晚Vania",
+    "type": "vtuber",
+    "room": 23039092,
+    "group_name": ""
+  },
   "65365286": {
     "name": "尽憾Eleanor",
     "type": "vtuber",
@@ -16161,6 +16233,12 @@
     "name": "佳奈Nya",
     "type": "vtuber",
     "room": 5156036,
+    "group_name": ""
+  },
+  "66796740": {
+    "name": "Serin塞琳",
+    "type": "vtuber",
+    "room": 2751313,
     "group_name": ""
   },
   "66827608": {
@@ -18543,6 +18621,12 @@
     "name": "阮阮Rabiice",
     "type": "vtuber",
     "room": 26310144,
+    "group_name": ""
+  },
+  "218105859": {
+    "name": "秋華_Lycor",
+    "type": "vtuber",
+    "room": 1952673215,
     "group_name": ""
   },
   "219563792": {
@@ -28025,6 +28109,12 @@
     "room": 22095341,
     "group_name": "神楽组"
   },
+  "527574478": {
+    "name": "雪影KSC",
+    "type": "vtuber",
+    "room": 24677998,
+    "group_name": ""
+  },
   "527901510": {
     "name": "深井兔",
     "type": "vtuber",
@@ -32027,6 +32117,12 @@
     "room": 1820703922,
     "group_name": "VirtuaReal"
   },
+  "1048331838": {
+    "name": "伊迩Eira_失语唱见版",
+    "type": "vtuber",
+    "room": 1779508332,
+    "group_name": ""
+  },
   "1048674855": {
     "name": "摆摆茫",
     "type": "vtuber",
@@ -32255,6 +32351,12 @@
     "room": 24194734,
     "group_name": ""
   },
+  "1075012883": {
+    "name": "星落Memento",
+    "type": "vtuber",
+    "room": 26347392,
+    "group_name": ""
+  },
   "1076721142": {
     "name": "天竹Amatake",
     "type": "vtuber",
@@ -32362,6 +32464,12 @@
     "type": "vtuber",
     "room": 23089686,
     "group_name": "WACTOR"
+  },
+  "1089224944": {
+    "name": "烟徒Yanto",
+    "type": "vtuber",
+    "room": 30113238,
+    "group_name": ""
   },
   "1089732924": {
     "name": "飘雪贞白_Official",
@@ -33921,6 +34029,12 @@
     "name": "bili_1267463286",
     "type": "vtuber",
     "room": 23178720,
+    "group_name": ""
+  },
+  "1268663038": {
+    "name": "kk阿珂-AKO",
+    "type": "vtuber",
+    "room": 30829990,
     "group_name": ""
   },
   "1269219413": {
@@ -40588,6 +40702,12 @@
     "type": "vtuber",
     "room": 23568483,
     "group_name": ""
+  },
+  "2011231120": {
+    "name": "泠奈rina",
+    "type": "vtuber",
+    "room": 1870881465,
+    "group_name": "问尘仙会"
   },
   "2011749793": {
     "name": "暖树树呀",
@@ -47711,6 +47831,12 @@
     "room": 32552270,
     "group_name": ""
   },
+  "3494353171384469": {
+    "name": "_咩咩同学",
+    "type": "vtuber",
+    "room": 1707005591,
+    "group_name": ""
+  },
   "3494353194453111": {
     "name": "露莎尼尔",
     "type": "vtuber",
@@ -49493,6 +49619,12 @@
     "room": 30499494,
     "group_name": "猫邮社"
   },
+  "3537113379244856": {
+    "name": "Evra_Channel",
+    "type": "vtuber",
+    "room": 30566948,
+    "group_name": "八木百货"
+  },
   "3537113442159475": {
     "name": "嘛小啾",
     "type": "vtuber",
@@ -50025,6 +50157,12 @@
     "name": "永夜雨眠",
     "type": "vtuber",
     "room": 31085441,
+    "group_name": ""
+  },
+  "3546379957832076": {
+    "name": "Asuka香香呀",
+    "type": "vtuber",
+    "room": 30807127,
     "group_name": ""
   },
   "3546380113021396": {
@@ -51363,7 +51501,7 @@
     "name": "呼呼miku",
     "type": "vtuber",
     "room": 1785949878,
-    "group_name": "冬日之家Ultra（北立交桥）"
+    "group_name": "猫猫祟祟（北立交桥）"
   },
   "3546609145088627": {
     "name": "园金金_Official",
@@ -51550,6 +51688,12 @@
     "type": "vtuber",
     "room": 32025114,
     "group_name": ""
+  },
+  "3546628862511170": {
+    "name": "星妮Venis",
+    "type": "vtuber",
+    "room": 1722697068,
+    "group_name": "GravityS Project"
   },
   "3546628944300607": {
     "name": "她叫我小三耶",
@@ -51995,6 +52139,12 @@
     "room": 32632062,
     "group_name": ""
   },
+  "3546665839495884": {
+    "name": "真真大王o",
+    "type": "vtuber",
+    "room": 32689967,
+    "group_name": ""
+  },
   "3546667099883858": {
     "name": "圣魔社SeiMa",
     "type": "group",
@@ -52005,6 +52155,12 @@
     "name": "琼榆系咩啊",
     "type": "vtuber",
     "room": 1892863827,
+    "group_name": ""
+  },
+  "3546668817451349": {
+    "name": "夜樱透-代号zero3",
+    "type": "vtuber",
+    "room": 32601928,
     "group_name": ""
   },
   "3546668995709215": {
@@ -52210,6 +52366,12 @@
     "type": "vtuber",
     "room": 1708057486,
     "group_name": "叙事者网络Project"
+  },
+  "3546689960938016": {
+    "name": "風見ロク",
+    "type": "vtuber",
+    "room": 1773504762,
+    "group_name": "银潮project(北立交桥)"
   },
   "3546690632026848": {
     "name": "婉歌_wanan",
@@ -52425,6 +52587,12 @@
     "name": "波汐咚咚",
     "type": "vtuber",
     "room": 1708051427,
+    "group_name": ""
+  },
+  "3546706689919310": {
+    "name": "费莉Cia",
+    "type": "vtuber",
+    "room": 1943248472,
     "group_name": ""
   },
   "3546706689919353": {
@@ -53086,6 +53254,12 @@
     "type": "vtuber",
     "room": 1788392766,
     "group_name": "猫猫祟祟（北立交桥）"
+  },
+  "3546778957777244": {
+    "name": "遥星yoose",
+    "type": "vtuber",
+    "room": 1788394194,
+    "group_name": ""
   },
   "3546779039566491": {
     "name": "怡崽是奶凶暴龙",
@@ -54329,6 +54503,12 @@
     "room": 1852870740,
     "group_name": ""
   },
+  "3546912221301376": {
+    "name": "铃鹿卷卷",
+    "type": "vtuber",
+    "room": 1880050526,
+    "group_name": ""
+  },
   "3546912802212553": {
     "name": "久爱薰Kaoru",
     "type": "vtuber",
@@ -54388,6 +54568,12 @@
     "type": "vtuber",
     "room": 1879188818,
     "group_name": ""
+  },
+  "3546917921360382": {
+    "name": "凛华Reika",
+    "type": "vtuber",
+    "room": 1796126153,
+    "group_name": "银潮project(北立交桥)"
   },
   "3546919863323538": {
     "name": "奈卡Fortuna",
@@ -54851,6 +55037,12 @@
     "room": 1817646030,
     "group_name": ""
   },
+  "3632312134667110": {
+    "name": "阿焓Akit",
+    "type": "vtuber",
+    "room": 1869215717,
+    "group_name": ""
+  },
   "3632315773225645": {
     "name": "棠棠-Guoer",
     "type": "vtuber",
@@ -55229,6 +55421,12 @@
     "room": 1850496542,
     "group_name": ""
   },
+  "3706998208072555": {
+    "name": "霞间凪_Nagi",
+    "type": "vtuber",
+    "room": 1901585491,
+    "group_name": ""
+  },
   "3707002056346031": {
     "name": "暹夭夭MoChi",
     "type": "vtuber",
@@ -55313,6 +55511,12 @@
     "room": 1876314183,
     "group_name": ""
   },
+  "3707026662230240": {
+    "name": "巍也_Veyr",
+    "type": "vtuber",
+    "room": 1840114884,
+    "group_name": "幻想社Symphony"
+  },
   "3707026662230885": {
     "name": "Poya2",
     "type": "vtuber",
@@ -55335,6 +55539,12 @@
     "name": "绒绒_RonRon",
     "type": "vtuber",
     "room": 1700308869,
+    "group_name": ""
+  },
+  "3707033335368220": {
+    "name": "茉宇Mute",
+    "type": "vtuber",
+    "room": 1700300962,
     "group_name": ""
   },
   "3707038819421130": {
@@ -55365,6 +55575,12 @@
     "name": "草莓味的乐凌枫",
     "type": "vtuber",
     "room": 1751764694,
+    "group_name": ""
+  },
+  "3707046025234552": {
+    "name": "沁若若Tina",
+    "type": "vtuber",
+    "room": 1764824205,
     "group_name": ""
   },
   "3707047143016490": {
