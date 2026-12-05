@@ -4346,6 +4346,13 @@
     "face": "/bfs/face/48af57c0c18a3a090b69c5fb939b6bfa690a8882.jpg",
     "group_name": ""
   },
+  "1783326": {
+    "name": "胡妙妙miumiu",
+    "type": "vtuber",
+    "room_id": 5082603,
+    "face": "/bfs/face/e4b86b190188638bcd2773823cb175c13f5d77af.jpg",
+    "group_name": ""
+  },
   "1783955": {
     "name": "朵芊",
     "type": "vtuber",
@@ -10135,6 +10142,13 @@
     "face": "/bfs/face/621e48e0780430ef46e651808f8af2fc64f93aef.jpg",
     "group_name": ""
   },
+  "8539732": {
+    "name": "小鸡蛋eggie",
+    "type": "vtuber",
+    "room_id": 3848358,
+    "face": "/bfs/face/ed6203c2d3c0b3d832387d77b4ba33090bcf6258.jpg",
+    "group_name": ""
+  },
   "8558290": {
     "name": "顾晓Khaos",
     "type": "vtuber",
@@ -11058,6 +11072,13 @@
     "room_id": 519508,
     "face": "/bfs/face/8edb204c93d99ce4fca2477e7d16173b482879b4.jpg",
     "group_name": ""
+  },
+  "10318678": {
+    "name": "林希Rincy",
+    "type": "vtuber",
+    "room_id": 1089923,
+    "face": "/bfs/face/14e8b5aa29ea7e875d48b210751eb055eca93aa1.jpg",
+    "group_name": "GravityS Project"
   },
   "10351999": {
     "name": "樱井乃爱Noa",
@@ -16231,6 +16252,13 @@
     "room_id": 414081,
     "face": "/bfs/face/689b108901c54ed4f3093bcab640bb6d5bd821c1.jpg",
     "group_name": "夕映结社"
+  },
+  "28094189": {
+    "name": "天狗浩奇",
+    "type": "vtuber",
+    "room_id": 3631354,
+    "face": "/bfs/face/1c8cc344ef12f5b32934053efc5096fcf90b3f41.jpg",
+    "group_name": ""
   },
   "28198344": {
     "name": "小怪受Channel",
@@ -48348,6 +48376,13 @@
     "face": "/bfs/face/69ac724a1122e55a1b29f83fc2ea99d7c2c3f677.jpg",
     "group_name": ""
   },
+  "2072647602": {
+    "name": "浪猫鸭呀",
+    "type": "vtuber",
+    "room_id": 1750750933,
+    "face": "/bfs/face/ac85d15fb5f6d691d6c0619b5e1210fccb7b267b.jpg",
+    "group_name": ""
+  },
   "2072717192": {
     "name": "万拓普TOP",
     "type": "vtuber",
@@ -60773,6 +60808,13 @@
     "face": "/bfs/face/fe64e724d942b9feb2f355ff4a33d0498789af16.jpg",
     "group_name": ""
   },
+  "3546633136507166": {
+    "name": "露露秋Lumielle",
+    "type": "vtuber",
+    "room_id": 1847874632,
+    "face": "/bfs/face/8d013333e688d7b94fc481843521c0ab3a44e012.jpg",
+    "group_name": ""
+  },
   "3546633484634208": {
     "name": "次亿口小布丁",
     "type": "vtuber",
@@ -61163,6 +61205,13 @@
     "type": "vtuber",
     "room_id": 32434709,
     "face": "/bfs/face/9bc906f8f321807f6303df50cea5cb7a7fca5406.jpg",
+    "group_name": ""
+  },
+  "3546658560280939": {
+    "name": "唏呐呐",
+    "type": "vtuber",
+    "room_id": 1975897403,
+    "face": "/bfs/face/a8f4a659c2d5b3d65ee36d98db86f4c6fdc92c66.jpg",
     "group_name": ""
   },
   "3546658751122276": {
@@ -62046,6 +62095,13 @@
     "room_id": 1842352445,
     "face": "/bfs/face/023acb7109c55200561c630cdbc0861fc21db335.jpg",
     "group_name": ""
+  },
+  "3546725352475324": {
+    "name": "帕露帕Rupa",
+    "type": "vtuber",
+    "room_id": 1840112060,
+    "face": "/bfs/face/be37b20943a8b46c335c389bbb1936195dc97c8b.jpg",
+    "group_name": "幻想社Symphony"
   },
   "3546725413292351": {
     "name": "小清玫Ami",
@@ -64047,6 +64103,13 @@
     "type": "vtuber",
     "room_id": 1777647491,
     "face": "/bfs/face/6b4f0c60c99468b982168371fe3146fd25b3f621.webp",
+    "group_name": ""
+  },
+  "3546904723982725": {
+    "name": "茵陈Pari",
+    "type": "vtuber",
+    "room_id": 1791261589,
+    "face": "/bfs/face/4ef7a3cd8de7637d8c9229c228ffcdffeb7046d0.jpg",
     "group_name": ""
   },
   "3546905170676332": {
