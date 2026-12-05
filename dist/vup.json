@@ -1413,6 +1413,13 @@
     "face": "/bfs/face/c39eb52bfe837680af7fb4853c9b783269702d69.jpg",
     "group_name": ""
   },
+  "389308": {
+    "name": "沉默寡言老末花",
+    "type": "vtuber",
+    "room": 464520,
+    "face": "/bfs/garb/e160119422916a6fad468b90ea3b2bbe2bb0f6e8.png",
+    "group_name": ""
+  },
   "391753": {
     "name": "Vespero",
     "type": "vtuber",
@@ -7608,6 +7615,13 @@
     "face": "/bfs/face/178ac64c3435db76caca045cce2a91ae279adaf1.jpg",
     "group_name": ""
   },
+  "4742178": {
+    "name": "喵棉_miao",
+    "type": "vtuber",
+    "room": 30822919,
+    "face": "/bfs/face/125dd1b25ca65f5b01db430f3972265569e0b7fc.jpg",
+    "group_name": ""
+  },
   "4753926": {
     "name": "闻枝Nano",
     "type": "vtuber",
@@ -9783,6 +9797,13 @@
     "type": "vtuber",
     "room": 12770821,
     "face": "/bfs/face/09755c01811a1894992577ce8dfe8d38585f52b2.jpg",
+    "group_name": ""
+  },
+  "8136579": {
+    "name": "狐阿岚alandhe",
+    "type": "vtuber",
+    "room": 239858,
+    "face": "/bfs/face/7253c1fcb6ee29c79893c5fc3f78f6b4cd8c4f59.jpg",
     "group_name": ""
   },
   "8140088": {
@@ -12039,6 +12060,13 @@
     "face": "/bfs/face/3739dfcdfa9aee84ff789a4cb8c64ade41370ee3.jpg",
     "group_name": "极光社"
   },
+  "12557622": {
+    "name": "卿玖Jio",
+    "type": "vtuber",
+    "room": 6411294,
+    "face": "/bfs/face/29ac6b6e2bc10208e3720eceb0efc2dcc0bead35.jpg",
+    "group_name": "纸片人计划"
+  },
   "12571355": {
     "name": "白夜墨",
     "type": "vtuber",
@@ -12170,6 +12198,13 @@
     "type": "vtuber",
     "room": 290127,
     "face": "/bfs/face/06df65c71a39919fe7bc0718ac9728a84a4f9ab3.jpg",
+    "group_name": ""
+  },
+  "12849008": {
+    "name": "Slime-团子",
+    "type": "vtuber",
+    "room": 10396639,
+    "face": "/bfs/face/6c1bb57163f50329ba0ddcd3fd1231365e5e349d.jpg",
     "group_name": ""
   },
   "12862137": {
@@ -13334,6 +13369,13 @@
     "face": "/bfs/face/8691e4185d84b9cfb57983f9f9c3a38cc5f0db00.jpg",
     "group_name": ""
   },
+  "15786749": {
+    "name": "大萌是只菜猫",
+    "type": "vtuber",
+    "room": 8131161,
+    "face": "/bfs/face/c2a547fb205d5470762d5255856d9ae224cede74.jpg",
+    "group_name": "ChaosLiveSprout"
+  },
   "15811099": {
     "name": "Quintincy_初号机",
     "type": "vtuber",
@@ -13815,6 +13857,13 @@
     "type": "vtuber",
     "room": 22289943,
     "face": "/bfs/face/a7bf35116ffd9e55edc7121fc42c22bf2e475305.jpg",
+    "group_name": ""
+  },
+  "17827691": {
+    "name": "渊丞",
+    "type": "vtuber",
+    "room": 1861784252,
+    "face": "/bfs/face/7827681d528b2dd9972242deb749f52970b16c3e.jpg",
     "group_name": ""
   },
   "17832530": {
@@ -14307,6 +14356,13 @@
     "face": "/bfs/face/ccdc3130820167011dc0627ed564c9d740d82f81.jpg",
     "group_name": ""
   },
+  "19893070": {
+    "name": "九咪呼噜大王",
+    "type": "vtuber",
+    "room": 1920788178,
+    "face": "/bfs/face/908ee7d49c5da6e849f6e9724db098c0910c9b94.jpg",
+    "group_name": ""
+  },
   "19910651": {
     "name": "虹河ラキ搬运",
     "type": "vtuber",
@@ -14591,7 +14647,7 @@
     "name": "离乾-nazoka",
     "type": "vtuber",
     "room": 12655356,
-    "face": "/bfs/face/b0ec2cf412e4339c13eedaff62356c06239a7821.jpg",
+    "face": "/bfs/face/ddb0652381c5c6e0c0d7aedc114b1015d5cbcd61.jpg",
     "group_name": ""
   },
   "20873473": {
@@ -19984,6 +20040,13 @@
     "face": "/bfs/face/54a0922a1d8f48498c097990fb2b2e1dd50bd1ea.jpg",
     "group_name": ""
   },
+  "98702110": {
+    "name": "初Chuly",
+    "type": "vtuber",
+    "room": 1954355406,
+    "face": "/bfs/face/4af703c54ad64d28c0e842b6c745a4269b8cdbdc.jpg",
+    "group_name": ""
+  },
   "98780343": {
     "name": "云木青Aoki",
     "type": "vtuber",
@@ -22336,6 +22399,13 @@
     "face": "/bfs/face/d98e7a1bd31d227d1ea8c147bf0fdbc7b479bddd.jpg",
     "group_name": ""
   },
+  "263130721": {
+    "name": "困困Zzzo",
+    "type": "vtuber",
+    "room": 1899303589,
+    "face": "/bfs/face/3bf8e40f82a0eea71babadb033bfac9287e04d6d.jpg",
+    "group_name": ""
+  },
   "263179215": {
     "name": "佐倉杏Channel",
     "type": "vtuber",
@@ -22369,6 +22439,13 @@
     "type": "vtuber",
     "room": 7948429,
     "face": "/bfs/face/1f60c4952b075bed1d1d73e4aa3107af9497211e.jpg",
+    "group_name": ""
+  },
+  "266143242": {
+    "name": "腿腿Jo_Asen",
+    "type": "vtuber",
+    "room": 8578319,
+    "face": "/bfs/face/4b0fe9d717921989776434476d273147cf05508d.jpg",
     "group_name": ""
   },
   "266874228": {
@@ -23161,6 +23238,13 @@
     "room": 25869360,
     "face": "/bfs/face/2e0028a1e26e57b6c670cc59be65a10e46dee9bd.jpg",
     "group_name": ""
+  },
+  "300053253": {
+    "name": "缺土的图兔兔",
+    "type": "vtuber",
+    "room": 1833993293,
+    "face": "/bfs/face/3730ead63e6d956bc6112449c755df2e098a7762.jpg",
+    "group_name": "MZ次元"
   },
   "300312007": {
     "name": "PochiKorone",
@@ -34789,6 +34873,13 @@
     "face": "/bfs/face/41506ae4f9deab87b9f55b7b751db6346595884e.jpg",
     "group_name": "雨林社"
   },
+  "628564179": {
+    "name": "阿来教戏腔-唱见连",
+    "type": "vtuber",
+    "room": 1999929071,
+    "face": "/bfs/face/5981fb20f456d6d9035a9c775d3017a87af36acb.jpg",
+    "group_name": ""
+  },
   "628741823": {
     "name": "未星_Mihoshi",
     "type": "vtuber",
@@ -38364,6 +38455,13 @@
     "type": "vtuber",
     "room": 30099113,
     "face": "/bfs/face/21c337e1a372fa08149bb23a7a48210097b3c52c.jpg",
+    "group_name": ""
+  },
+  "1140515820": {
+    "name": "优姬在睡觉",
+    "type": "vtuber",
+    "room": 32077305,
+    "face": "/bfs/face/26e9df193c23495d7f7ef3cdadb363f8345f309d.jpg",
     "group_name": ""
   },
   "1141219033": {
@@ -45567,6 +45665,13 @@
     "type": "vtuber",
     "room": 27814346,
     "face": "/bfs/face/9709de74789b6b7a72cd2d0fecca0990dfd71bba.jpg",
+    "group_name": ""
+  },
+  "1837110614": {
+    "name": "锦秋秋_柿柿顺栗",
+    "type": "vtuber",
+    "room": 1917293075,
+    "face": "/bfs/face/36891fa126e2539b6539ab7bc7227df31dec32b8.jpg",
     "group_name": ""
   },
   "1838130467": {
@@ -55670,6 +55775,13 @@
     "face": "/bfs/face/90ac28c332ffa892aba0a45e2ef02d7309dc51c3.jpg",
     "group_name": ""
   },
+  "3494350638025240": {
+    "name": "芙可伊keyi",
+    "type": "vtuber",
+    "room": 30013345,
+    "face": "/bfs/face/235c0b41037594473c6f155091c996153336154c.jpg",
+    "group_name": ""
+  },
   "3494350705133689": {
     "name": "小糯米sama",
     "type": "vtuber",
@@ -59149,6 +59261,13 @@
     "face": "/bfs/face/72009bf2d8f71ea0044d32673595bcdc2c78f3cc.jpg",
     "group_name": ""
   },
+  "3546559220288431": {
+    "name": "小超人先生",
+    "type": "vtuber",
+    "room": 32417629,
+    "face": "/bfs/face/cc07a016e7dcb067f061319bef9a9257de6ef100.jpg",
+    "group_name": ""
+  },
   "3546559320951456": {
     "name": "容涯-Akuma",
     "type": "vtuber",
@@ -60262,6 +60381,13 @@
     "face": "/bfs/face/e2ee8b8eecf4150d7ec80432cfe73b06b1c6a31c.jpg",
     "group_name": ""
   },
+  "3546620750727564": {
+    "name": "小梅梅烦脑",
+    "type": "vtuber",
+    "room": 32266981,
+    "face": "/bfs/face/eb54b30ee6909a115440f54f9f4adc54e6d08b1f.jpg",
+    "group_name": ""
+  },
   "3546623902747508": {
     "name": "百变魔女小脑斧promax",
     "type": "vtuber",
@@ -61060,6 +61186,13 @@
     "face": "/bfs/face/78e688d12ce66f3bb30393ea5e5a6bc4e2b51906.jpg",
     "group_name": "天枢project"
   },
+  "3546685426894914": {
+    "name": "玛米Mamie",
+    "type": "vtuber",
+    "room": 1843664777,
+    "face": "/bfs/face/6c9049a93e1310869995422718cde5e613ad88c1.jpg",
+    "group_name": ""
+  },
   "3546686123150136": {
     "name": "星辰Yawn",
     "type": "vtuber",
@@ -61352,6 +61485,13 @@
     "type": "vtuber",
     "room": 1708051427,
     "face": "/bfs/face/fd8c4547083765e4c23a0c1bdad66cf44bcd9f22.jpg",
+    "group_name": ""
+  },
+  "3546706543118520": {
+    "name": "豆腐TOFU_rix",
+    "type": "vtuber",
+    "room": 1882309744,
+    "face": "/bfs/face/d282f187264603ddbe85692a1b42418b4a7ac158.jpg",
     "group_name": ""
   },
   "3546706689919310": {
@@ -62600,6 +62740,13 @@
     "face": "/bfs/face/8de40410ecc97ce457ce34942d5c6d942273bb8f.jpg",
     "group_name": "幻想社Fantas1A"
   },
+  "3546836690274307": {
+    "name": "眠音花恋Kalen",
+    "type": "vtuber",
+    "room": 1995130898,
+    "face": "/bfs/face/a0153ab762641c2e9f5b7401079cc07c45df1300.jpg",
+    "group_name": ""
+  },
   "3546837206173987": {
     "name": "醇月-被夺舍版",
     "type": "vtuber",
@@ -63447,6 +63594,13 @@
     "face": "/bfs/face/4f126210e07c62aeef356590b1bc31d0abd3a6ac.jpg",
     "group_name": ""
   },
+  "3546903119661721": {
+    "name": "莓音_Softer",
+    "type": "vtuber",
+    "room": 1827738708,
+    "face": "/bfs/face/72b615aaac66b524d4ebc53110e5bc41b261a7c8.jpg",
+    "group_name": ""
+  },
   "3546903155312757": {
     "name": "茉翎Lene",
     "type": "vtuber",
@@ -63564,6 +63718,13 @@
     "type": "group",
     "room": 0,
     "face": "/bfs/face/48af3dbf37961af6824ca01b97b7faa4ee68b49a.jpg",
+    "group_name": ""
+  },
+  "3546910533093593": {
+    "name": "久我山眠",
+    "type": "vtuber",
+    "room": 1746232907,
+    "face": "/bfs/face/efed51004a13902c05a717b83ec7a0dc92eacc84.jpg",
     "group_name": ""
   },
   "3546911097228124": {
@@ -63901,6 +64062,13 @@
     "room": 1906089471,
     "face": "/bfs/face/f9d169830f047393d727144e0965ac6ee4056cc2.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
+  },
+  "3546949340891241": {
+    "name": "爱気值",
+    "type": "vtuber",
+    "room": 1764690473,
+    "face": "/bfs/face/fdcc6ed4de1ec88d59ceff477671b30d802138fc.jpg",
+    "group_name": ""
   },
   "3546949842110875": {
     "name": "雪乃铃",
@@ -64315,6 +64483,13 @@
     "face": "/bfs/face/766945249fc980abccc2fc0e526402d951baddbb.jpg",
     "group_name": ""
   },
+  "3690982660901802": {
+    "name": "林粟月sky",
+    "type": "vtuber",
+    "room": 1847356082,
+    "face": "/bfs/face/42045319c2d0441b0699ada41ac2db3a0dce29ec.jpg",
+    "group_name": "GravityS Project"
+  },
   "3690983151634818": {
     "name": "林大王ouo",
     "type": "vtuber",
@@ -64413,6 +64588,13 @@
     "face": "/bfs/face/7373cddfb35080db19e7f2ede093cf33530ce3cf.jpg",
     "group_name": ""
   },
+  "3691002005031184": {
+    "name": "喵神玥",
+    "type": "vtuber",
+    "room": 1966814349,
+    "face": "/bfs/face/ae233f1700eb90ff2173d16e143d37c772a99b6f.jpg",
+    "group_name": ""
+  },
   "3691003791804492": {
     "name": "雾诗桃momo",
     "type": "vtuber",
@@ -64453,6 +64635,13 @@
     "type": "vtuber",
     "room": 1741182615,
     "face": "/bfs/face/8452f1b2a8d71b08b1337eebb357a0ce4adf8f49.jpg",
+    "group_name": ""
+  },
+  "3691008629934123": {
+    "name": "夜昼夢",
+    "type": "vtuber",
+    "room": 1944495410,
+    "face": "/bfs/face/72e719a4be5c91573ae10239a0a402ff302b83ed.jpg",
     "group_name": ""
   },
   "3691009617693395": {
@@ -64497,6 +64686,13 @@
     "face": "/bfs/face/d89e825134bef5236e30bdfb7c2cd4da44fbe3eb.jpg",
     "group_name": "星彩学园"
   },
+  "3706934383347842": {
+    "name": "心春Koharu",
+    "type": "vtuber",
+    "room": 1726390810,
+    "face": "/bfs/face/67aa83e845cb5aff5209ba2e3ac46f20b6ae59c9.jpg",
+    "group_name": ""
+  },
   "3706937617156501": {
     "name": "i雾里桑桑",
     "type": "vtuber",
@@ -64530,6 +64726,13 @@
     "type": "vtuber",
     "room": 0,
     "face": "/bfs/face/ca9fa193b7c15d417f38372c277a23789a6ecfc2.jpg",
+    "group_name": ""
+  },
+  "3706944531466688": {
+    "name": "西野柚子OvO",
+    "type": "vtuber",
+    "room": 1724775825,
+    "face": "/bfs/face/877b70d4c4b7878ff309a128d1331bd546d4816a.jpg",
     "group_name": ""
   },
   "3706944667781306": {
