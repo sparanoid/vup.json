@@ -16532,7 +16532,7 @@
     "name": "山海-诵歌",
     "type": "vtuber",
     "room": 10820539,
-    "face": "/bfs/face/a5bda9cfeb95ccbce3500860cd8458f5bfc1a244.jpg",
+    "face": "/bfs/face/497804b0f0fe1ac747733661155aac114b398b62.jpg",
     "group_name": ""
   },
   {
@@ -17428,7 +17428,7 @@
     "name": "法里达",
     "type": "vtuber",
     "room": 972474,
-    "face": "/bfs/face/a6046c3caf79fc9a6cd248e448da704f62db42ef.jpg",
+    "face": "/bfs/face/c3b1cee1f762e8be7f72ae87d03af4f1428da0b6.jpg",
     "group_name": ""
   },
   {
@@ -24165,6 +24165,14 @@
     "type": "vtuber",
     "room": 5432394,
     "face": "/bfs/face/894d8efdd0e41a9a67e00c10f7f5286863c7a687.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 172872071,
+    "name": "c星苍",
+    "type": "vtuber",
+    "room": 4972628,
+    "face": "/bfs/face/60f16b5f053dcc35f077a0e69464d64dd0dd47f4.jpg",
     "group_name": ""
   },
   {
@@ -43708,7 +43716,7 @@
     "name": "犬绒Mofu",
     "type": "vtuber",
     "room": 1791260716,
-    "face": "/bfs/face/d9a08b44f608c86f36ce9a0b05fe34735a84bf58.jpg",
+    "face": "/bfs/face/055b135e7b461910d528880e4342993542bd2eaa.jpg",
     "group_name": "VirtuaReal"
   },
   {
@@ -52068,7 +52076,7 @@
     "name": "阿南lna",
     "type": "vtuber",
     "room": 1753113828,
-    "face": "/bfs/face/529473e427d6eba79484f18abec945134cd626c2.jpg",
+    "face": "/bfs/face/dff6b6640b736a9400efa37f7a4e7bf99db207a2.jpg",
     "group_name": ""
   },
   {
@@ -61924,7 +61932,7 @@
     "name": "黑桃Spetto",
     "type": "vtuber",
     "room": 27568051,
-    "face": "/bfs/face/9e2f7572bbc7249f756f72754ef1f61f7ca7a0b1.jpg",
+    "face": "/bfs/face/d56a4815df13da7896abfdae3a2097acc64a791a.jpg",
     "group_name": ""
   },
   {
@@ -62653,6 +62661,14 @@
     "type": "vtuber",
     "room": 27826238,
     "face": "/bfs/face/1835aaf96a8b5f9232a21ae6352f4a4165e47c6e.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3493288122256283,
+    "name": "是旺财呀woof",
+    "type": "vtuber",
+    "room": 27713609,
+    "face": "/bfs/face/4fa813739e1868b846d44260a7499870974117af.jpg",
     "group_name": ""
   },
   {
@@ -64772,7 +64788,7 @@
     "name": "温以泠",
     "type": "vtuber",
     "room": 30118851,
-    "face": "/bfs/face/9961665f0178b2f2446318215a462bf3062658aa.webp",
+    "face": "/bfs/face/7a1b1d82830fc32c3d5f0f80bd87f0600254106e.webp",
     "group_name": ""
   },
   {
@@ -65108,7 +65124,7 @@
     "name": "灵炘Xin",
     "type": "vtuber",
     "room": 1840171442,
-    "face": "/bfs/face/5d9d584775247e5b268124076c95367e4a56680b.jpg",
+    "face": "/bfs/face/bb571c6a6981b420fa2c2f37b64082b8b170cac5.jpg",
     "group_name": ""
   },
   {
@@ -71476,7 +71492,7 @@
     "name": "Doki满满",
     "type": "vtuber",
     "room": 1922212716,
-    "face": "/bfs/face/14096314a0dd9ed1cffee5128c389c31e0ffd240.jpg",
+    "face": "/bfs/face/ae8423cee8bba72d460d4bda503b00c76eb1b674.jpg",
     "group_name": ""
   },
   {
@@ -71910,6 +71926,14 @@
     "room": 1847875275,
     "face": "/bfs/face/c69961f2a774858e82c3074b01957f68012e1b40.jpg",
     "group_name": ""
+  },
+  {
+    "uid": 3546864460761385,
+    "name": "时羽hane",
+    "type": "vtuber",
+    "room": 1813444255,
+    "face": "/bfs/face/f1c102acbaea443a62841997d8255ca556ee0659.jpg",
+    "group_name": "冬日之家Ultra（北立交桥）"
   },
   {
     "uid": 3546864555133912,
@@ -73268,7 +73292,7 @@
     "name": "织愿Fairy",
     "type": "vtuber",
     "room": 1702260479,
-    "face": "/bfs/face/f470327e788a78bc4b8e04e5b6412d7384af69cd.jpg",
+    "face": "/bfs/face/972b132be9b2f7522ea5cf8c41d8f40c75a9dc8a.jpg",
     "group_name": "妖精管理局（北立交桥）"
   },
   {
