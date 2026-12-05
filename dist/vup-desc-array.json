@@ -14472,6 +14472,15 @@
     "group_name": ""
   },
   {
+    "uid": 10995072,
+    "name": "浮元子FuO",
+    "type": "vtuber",
+    "room": 8227613,
+    "face": "/bfs/face/1002b7524512293f72eb7f55c506419a2df3dc6b.jpg",
+    "sign": "你好！我是鼓气河豚！直播时间是早9晚8两场每场播2小时左右，周四休息，内容在置顶周表！\n直播通知群：759316411\n祝你开心！",
+    "group_name": ""
+  },
+  {
     "uid": 10999523,
     "name": "迟川miyo",
     "type": "vtuber",
@@ -21096,6 +21105,15 @@
     "group_name": ""
   },
   {
+    "uid": 29302432,
+    "name": "好运黑黑",
+    "type": "vtuber",
+    "room": 1200597,
+    "face": "/bfs/face/c67932de10e7a8739738f71e9ba0c6fe16c8d6a0.jpg",
+    "sign": "想成为闪闪发光的小猫喵！直播时间0-4点，欢迎加入“不似族”喵！信条：“嘿嘿笑一下，就又能多活一天喵。”",
+    "group_name": ""
+  },
+  {
     "uid": 29371864,
     "name": "账号已注喵",
     "type": "vtuber",
@@ -21166,6 +21184,15 @@
     "face": "/bfs/face/a662610d86e5985c3091b3b4c86163aeb1a21e17.jpg",
     "sign": "呀吼～各位好！这里是来自larimar星的二次元宇宙人，是游戏实况配音up主/唱见。配音合作或合唱请私信~ ",
     "group_name": ""
+  },
+  {
+    "uid": 30056722,
+    "name": "槐夏十伍",
+    "type": "vtuber",
+    "room": 11863288,
+    "face": "/bfs/face/67bda97ad25c1cebf1e7496d6c0c6cf10db797c2.jpg",
+    "sign": "养成系歌势（努力学习英文歌ing）\n目前擅长：古风 戏腔 流行\n直播时间：早八晚七（请多多支持喵✧₍^˶- ˕ -˵^₎✧）",
+    "group_name": "极光社"
   },
   {
     "uid": 30123673,
@@ -22137,6 +22164,15 @@
     "room": 469803,
     "face": "/bfs/face/e146d26c22d13b7210cf0dab5ee731518637fbbb.jpg",
     "sign": "个人势VUP,相信我们都值得更好的",
+    "group_name": ""
+  },
+  {
+    "uid": 35300611,
+    "name": "相对省略",
+    "type": "vtuber",
+    "room": 9180994,
+    "face": "/bfs/face/aae30da060dfa135562584e789c3800e35158b5c.jpg",
+    "sign": "个人势/3D模型师 最厉害的粉色猫猫 www不是烧猫猫 电子幽灵的小挂件",
     "group_name": ""
   },
   {
@@ -28230,6 +28266,15 @@
     "room": 22454038,
     "face": "/bfs/face/1f8f362293d13d23fafac7ad7b250ace036a527e.jpg",
     "sign": "有点懒",
+    "group_name": ""
+  },
+  {
+    "uid": 226312168,
+    "name": "茗茶羽纱Daphne",
+    "type": "vtuber",
+    "room": 1911272735,
+    "face": "/bfs/face/a05bce8bf242006c8e6d3b13ba65a93ec95b9d1e.jpg",
+    "sign": "台v吉他弹唱歌势✨希望吉他可以去除心灵的污染 ✨龙井小羽毛茶会:1036524944",
     "group_name": ""
   },
   {
@@ -41190,6 +41235,15 @@
     "room": 25657518,
     "face": "/bfs/face/9011539f5cd62788226bc50cb4fe568008d7cb60.jpg",
     "sign": "周一休息，直播时间群内通知。每周更新两个原创剧情视频。不要心疼主播，如果不能让你开心，那就是主播的失败。",
+    "group_name": ""
+  },
+  {
+    "uid": 506966703,
+    "name": "天理天梦_Amu",
+    "type": "vtuber",
+    "room": 31811676,
+    "face": "/bfs/face/4eb6387ce1682644eff6bf172fe62ada05e8aec3.jpg",
+    "sign": "➻ 是很坏的吸血鬼女人，杂谈势 \nMono Team 【重生 Re:birth】所属\n我的领地：1016588210",
     "group_name": ""
   },
   {
@@ -73485,6 +73539,15 @@
     "group_name": ""
   },
   {
+    "uid": 3494368205867483,
+    "name": "NeoNova_Project",
+    "type": "group",
+    "room": 1746141359,
+    "face": "/bfs/face/1fac3098285dc66b043637020faaaa590cef023c.jpg",
+    "sign": "虚拟艺人团体NeoNova彩星社，简称NN。官方网站：https://www.vulcanuz.com/",
+    "group_name": ""
+  },
+  {
     "uid": 3494368396708256,
     "name": "青青草原无名草",
     "type": "vtuber",
@@ -75328,6 +75391,15 @@
     "face": "/bfs/face/00fb15a0bb7d627c69bc1238e5f38d8cea0b9ec7.jpg",
     "sign": "<EDEN>-「EVL研究所」所属 路过打工的二次元魔女",
     "group_name": "天枢project"
+  },
+  {
+    "uid": 3537123747564074,
+    "name": "糖里糖气_",
+    "type": "vtuber",
+    "room": 31942591,
+    "face": "/bfs/face/cbf43de14e81e4b898918f5b2df80f49c3afe1ad.jpg",
+    "sign": "周一到周五早上9:00-13:00晚上9:00-11:00\n周六游戏回9:30-12:30晚上9:00-12:00\n周日早上休息，晚上随意播",
+    "group_name": ""
   },
   {
     "uid": 3537124330572529,
@@ -77670,6 +77742,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546609434495292,
+    "name": "梨绪Rio",
+    "type": "vtuber",
+    "room": 31908260,
+    "face": "/bfs/face/04f03852ba2811dfc9521874cc229e23760ff37e.jpg",
+    "sign": "中英日韩多语唱见丨非全职丨不直播丨音乐软件同名丨幻想社1a组十期生(已毕业)丨商务合作Q1430277705",
+    "group_name": "幻想社Fantas1A"
+  },
+  {
     "uid": 3546610095098464,
     "name": "糯米naomin",
     "type": "vtuber",
@@ -79812,6 +79893,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546739954944289,
+    "name": "奶西姆提loli",
+    "type": "vtuber",
+    "room": 1770863016,
+    "face": "/bfs/face/e90923abf5489f95fa641a25c92debd840480097.jpg",
+    "sign": "希望我快乐，你也是。小梨窝:273092159",
+    "group_name": ""
+  },
+  {
     "uid": 3546739965430169,
     "name": "是虾虾啦丶",
     "type": "vtuber",
@@ -80386,6 +80476,15 @@
     "face": "/bfs/face/9e9052acc4b2582cb00f0e91933ad106326e8c94.jpg",
     "sign": "【妖精管理局】又菜又爱玩的油菜花~ 捉你陪我一起玩~ദ്ദി˶•̀֊•́)✧",
     "group_name": "妖精管理局（北立交桥）"
+  },
+  {
+    "uid": 3546779356235807,
+    "name": "丝瓜Uli",
+    "type": "vtuber",
+    "room": 1900561793,
+    "face": "/bfs/face/ed49ebc18d045cf6350e70ebcd685791b0064b3b.jpg",
+    "sign": "会玩游戏会唱歌也很健谈的蝶!\n直播时间：周二-周天：14-18（周一固休）\n小窝：309922736（口令：Uli）",
+    "group_name": ""
   },
   {
     "uid": 3546781036055061,
@@ -81207,6 +81306,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546854975342681,
+    "name": "法缪Famyu",
+    "type": "vtuber",
+    "room": 1850494000,
+    "face": "/bfs/face/2487f25253e4708f8810ce364ed5c34ece8c9bc3.jpg",
+    "sign": "Verdâtre·Voler·VUP·Venue! NEONOVA四期所属打工侦探参上！粉丝群1107636260",
+    "group_name": "NeoNova_Project"
+  },
+  {
     "uid": 3546855558351468,
     "name": "星悦nya_私皮制作中",
     "type": "vtuber",
@@ -81592,6 +81700,15 @@
     "face": "/bfs/face/0bd29df3c3d09ca8bb58d87518c1ee6295d550a1.jpg",
     "sign": "一只唱古风戏腔的朝天犼！\n直播时间：7：00-12：00\n古风曲库储备量1000+总有一首你喜欢的",
     "group_name": ""
+  },
+  {
+    "uid": 3546875877656634,
+    "name": "绒一RoE",
+    "type": "vtuber",
+    "room": 1748635242,
+    "face": "/bfs/face/9ce2ef2439b82ede6fe899232e287063ec009257.jpg",
+    "sign": "怪盗超级雪豹人＆在读大学生！NeoNova四期生！粉丝群：1107636758\n",
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3546876051720862,
@@ -82080,6 +82197,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546900229785808,
+    "name": "蕾娜蒂恩Renardine",
+    "type": "vtuber",
+    "room": 1908321871,
+    "face": "/bfs/face/5c0b8960cab0aab61154078fc962b8b0d17d3869.jpg",
+    "sign": "狐难道不是天才  不被定义爱自由の狐⭐️\n每周二定休  ",
+    "group_name": ""
+  },
+  {
     "uid": 3546900777142795,
     "name": "七浔ki的日记",
     "type": "vtuber",
@@ -82366,6 +82492,15 @@
     "face": "/bfs/face/17cd7b2d795ceb2f85485f0759afb321f4fbd808.jpg",
     "sign": "来自二维宇宙的星孔雀族音律乐者，以歌声为契，盼与你相逢相伴。粉丝群：1105822452",
     "group_name": ""
+  },
+  {
+    "uid": 3546913810942321,
+    "name": "蓝羽利兹",
+    "type": "vtuber",
+    "room": 1852879055,
+    "face": "/bfs/face/822b51c06222c862a0c5a0ac8ad0790c43f94a95.jpg",
+    "sign": "这个鸟很神秘～好像什么都没有写(⁎⁍̴̛ᴗ⁍̴̛⁎) 粉丝群号：1049427913",
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3546914620443605,
@@ -83772,6 +83907,15 @@
     "group_name": ""
   },
   {
+    "uid": 3706955984013503,
+    "name": "芙蕾露雅_Fleurua",
+    "type": "vtuber",
+    "room": 1972875914,
+    "face": "/bfs/face/4b7aa316181e24d77415caff18381953a0a62fa7.jpg",
+    "sign": "太好了！是清楚系杂谈堕天使（确信，，）\nMono Team—Re：Birth企划所属\n✧粉丝群：243233622",
+    "group_name": ""
+  },
+  {
     "uid": 3706960528542487,
     "name": "琥珀洵Cyan",
     "type": "vtuber",
@@ -83797,6 +83941,15 @@
     "face": "/bfs/face/6a52d94ba6f9de1282aad22bca17a61cd9ebe151.jpg",
     "sign": "GravityS所属｜来自月亮的魔↑法↓少女，祝你今晚好梦——嘎？",
     "group_name": "GravityS Project"
+  },
+  {
+    "uid": 3706966109063397,
+    "name": "路安Aether",
+    "type": "vtuber",
+    "room": 1748634309,
+    "face": "/bfs/face/c8aaeb1eb0ee15d3bc7638501b8862970f837059.jpg",
+    "sign": "「彩星集团」秘密项目组打工社畜、NeoNova四期生、杂谈势虚拟主播、粉丝群：1061408913",
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3706967484795570,
@@ -83905,6 +84058,15 @@
     "face": "/bfs/face/6de9276726e8f5fe893878e71cedec3a5ae345d3.jpg",
     "sign": "「幻窗一期生」努力就会有回报，平凡人也可以成为英雄！\n交流群：1109604186",
     "group_name": ""
+  },
+  {
+    "uid": 3706990882720351,
+    "name": "黑星露露亚",
+    "type": "vtuber",
+    "room": 1940899225,
+    "face": "/bfs/face/69956d10bdaab069e528d27780a1170c124a2902.jpg",
+    "sign": "✨优雅！极速！NeoNova所属爱飙车的龙骑士飒爽登场！去兜风吧，上车！ \n✨粉丝群：1107635683",
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3706991608335014,
@@ -84258,6 +84420,15 @@
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   {
+    "uid": 3707054791330791,
+    "name": "芙尔莉安Official",
+    "type": "vtuber",
+    "room": 1732287712,
+    "face": "/bfs/face/fbcc1348fa4e543ebbdf394196f83813223649c5.jpg",
+    "sign": "和MonoTeam签订契约的见习魔女困困牛娘，主杂谈歌势O.o疲惫无聊时都欢迎来播播间陪芙尔莉安聊天(*´v`*)",
+    "group_name": ""
+  },
+  {
     "uid": 3707054908771138,
     "name": "栖野澄_Lamia",
     "type": "vtuber",
@@ -84319,6 +84490,24 @@
     "face": "/bfs/face/d6a4a59dc3f0e2aa58fcb1ecd4d17793e56e0b7a.jpg",
     "sign": "welcome ",
     "group_name": ""
+  },
+  {
+    "uid": 3747505451830596,
+    "name": "艾莉娅_Liya",
+    "type": "vtuber",
+    "room": 1936491652,
+    "face": "/bfs/face/327f8b11a7c1d19a498d6802627b6a42b9c6ab7f.jpg",
+    "sign": "书之精灵不是智慧精灵哦\nFantasy-Book【故事书】",
+    "group_name": ""
+  },
+  {
+    "uid": 3747557769481831,
+    "name": "塔弥Tami",
+    "type": "vtuber",
+    "room": 1936494201,
+    "face": "/bfs/face/2b1d8ffe5eef4a79c094ffd63fe9bd2fcb9a0831.jpg",
+    "sign": "「幻想社进行曲」弥在大家的陪伴下成长！＜:3=  ",
+    "group_name": "幻想社Symphony"
   },
   {
     "uid": 3747561928134440,
