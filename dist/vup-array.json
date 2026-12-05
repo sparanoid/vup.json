@@ -25648,6 +25648,14 @@
     "group_name": ""
   },
   {
+    "uid": 258777056,
+    "name": "橘枳Kitsu",
+    "type": "vtuber",
+    "room": 13039697,
+    "face": "/bfs/face/ef21fb1a7301b21f3ba6aeacfc20fa8bcd8c11c0.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 258872141,
     "name": "星星Star-vtuber",
     "type": "vtuber",
@@ -73462,6 +73470,14 @@
     "room": 1950854338,
     "face": "/bfs/face/10dcd8c00378e871639888c130796a3622331fb2.jpg",
     "group_name": "三光五色（北立交桥）"
+  },
+  {
+    "uid": 3546930292459644,
+    "name": "幻月星Aoi",
+    "type": "vtuber",
+    "room": 1779342762,
+    "face": "/bfs/face/47572af421574190f72d0f7a11c7680dd84f3687.jpg",
+    "group_name": ""
   },
   {
     "uid": 3546930856593994,
