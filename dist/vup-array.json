@@ -36544,6 +36544,14 @@
     "group_name": ""
   },
   {
+    "uid": 504545980,
+    "name": "杏茶茶Qia",
+    "type": "vtuber",
+    "room": 30363357,
+    "face": "/bfs/face/15b80b445adf1308dc9c2b1039252a5adbc6a887.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 504674421,
     "name": "零诺Reino",
     "type": "vtuber",
@@ -45941,6 +45949,14 @@
     "type": "vtuber",
     "room": 23459804,
     "face": "/bfs/face/77143d096edccfe3bdb6606b7ca743f59ae7b5e7.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 1282573699,
+    "name": "悠七堕恋",
+    "type": "vtuber",
+    "room": 1830093368,
+    "face": "/bfs/face/e917e4e32c0e90c3a5003a3c3cd8a3f77a0874ab.jpg",
     "group_name": ""
   },
   {
@@ -74197,6 +74213,14 @@
     "type": "vtuber",
     "room": 1917291497,
     "face": "/bfs/face/b8c33aa2beb3b9394b4b6fc5ee95c44f7a721731.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3690972464548510,
+    "name": "晴宝Eagle",
+    "type": "vtuber",
+    "room": 1730467193,
+    "face": "/bfs/face/bc03457f718d53c55ec0cd600e4c6b8b44331161.jpg",
     "group_name": ""
   },
   {
