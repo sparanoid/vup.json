@@ -10058,6 +10058,13 @@
     "face": "/bfs/face/062840a3d165c859850c444aed546cfdad86bcf6.jpg",
     "group_name": ""
   },
+  "8430418": {
+    "name": "最上原CHU2",
+    "type": "vtuber",
+    "room_id": 4625570,
+    "face": "/bfs/face/0fab21bf9e9ff19a04c18d110e936323e1a74236.jpg",
+    "group_name": "GravityS Project"
+  },
   "8434213": {
     "name": "赝品来悲茶",
     "type": "vtuber",
@@ -10266,6 +10273,13 @@
     "type": "vtuber",
     "room_id": 43520,
     "face": "/bfs/face/01ec0a4c6173aea862546ee920947d4c99781bf3.jpg",
+    "group_name": ""
+  },
+  "8860404": {
+    "name": "若木相羊RomuLam",
+    "type": "vtuber",
+    "room_id": 9519725,
+    "face": "/bfs/face/fd560fb8a16e8404971eb7b55ad9d497ae770d44.jpg",
     "group_name": ""
   },
   "8881297": {
@@ -38490,6 +38504,13 @@
     "type": "vtuber",
     "room_id": 23167624,
     "face": "/bfs/face/2032e477a9c76fd163cc3db29c97382810eaceb3.jpg",
+    "group_name": ""
+  },
+  "1120744711": {
+    "name": "江皖小轻茶",
+    "type": "vtuber",
+    "room_id": 1743358826,
+    "face": "/bfs/face/a411c44db6122883975a488515a242f0ccec1c88.jpg",
     "group_name": ""
   },
   "1121242236": {
