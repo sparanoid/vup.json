@@ -118,6 +118,13 @@
     "face": "/bfs/face/04831670be98280c50119dfa2dd13367899a7b41.jpg",
     "group_name": ""
   },
+  "20368": {
+    "name": "塔罗_Thallo",
+    "type": "vtuber",
+    "room_id": 26867382,
+    "face": "/bfs/face/70fb02e56fb90ceafd9f109bf08b79136ba0038a.jpg",
+    "group_name": ""
+  },
   "21505": {
     "name": "蘭葵Ranao",
     "type": "vtuber",
@@ -1585,7 +1592,7 @@
     "name": "神圣的楼兰我",
     "type": "vtuber",
     "room_id": 6192987,
-    "face": "/bfs/face/9288588923ec9e16f30d0e6e2260a57b562ed840.jpg",
+    "face": "/bfs/face/a9998df2560b2ad220628d554397ed0c4bc99e4c.webp",
     "group_name": ""
   },
   "440557": {
@@ -2680,6 +2687,13 @@
     "face": "/bfs/face/975097215a42b18cd3c5ec4e5c54697e63a131fd.jpg",
     "group_name": ""
   },
+  "700707": {
+    "name": "柴斯chase",
+    "type": "vtuber",
+    "room_id": 564808,
+    "face": "/bfs/face/3131d7d8c50bed28a115b26ce802175edcb73d16.jpg",
+    "group_name": ""
+  },
   "703405": {
     "name": "天选姬_Official",
     "type": "vtuber",
@@ -3525,6 +3539,13 @@
     "type": "vtuber",
     "room_id": 664481,
     "face": "/bfs/face/5e08cb759e9c08f72cb6b7a53dc20b7811c2ce0f.jpg",
+    "group_name": ""
+  },
+  "1363377": {
+    "name": "夹心橙子_オレンジ",
+    "type": "vtuber",
+    "room_id": 22570873,
+    "face": "/bfs/face/bd1ad4321357c1960f143f6095adcde4573b44cd.jpg",
     "group_name": ""
   },
   "1363457": {
@@ -18113,6 +18134,13 @@
     "type": "vtuber",
     "room_id": 21824946,
     "face": "/bfs/face/a9fb3ce65453fd94264776adbf7ebde001863e7f.jpg",
+    "group_name": ""
+  },
+  "43931326": {
+    "name": "里欧Leo小鲨鱼",
+    "type": "vtuber",
+    "room_id": 1601013,
+    "face": "/bfs/face/bc1c6c6e1af1a0df6eb35560f771c42452afacc0.jpg",
     "group_name": ""
   },
   "43978304": {
@@ -43987,6 +44015,13 @@
     "face": "/bfs/face/1b818a8c708cf3f9547a37b64936d287cde67666.jpg",
     "group_name": ""
   },
+  "1651153399": {
+    "name": "夕禾Vesper",
+    "type": "vtuber",
+    "room_id": 1824997512,
+    "face": "/bfs/face/c21c73bbc6b81d7dc5fc0433874e7c68e635556d.jpg",
+    "group_name": ""
+  },
   "1651474144": {
     "name": "沐情moro",
     "type": "vtuber",
@@ -47499,6 +47534,13 @@
     "type": "vtuber",
     "room_id": 24361535,
     "face": "/bfs/face/5b3824ec6e757d29663f2ae25a2dfb61e7a2d323.jpg",
+    "group_name": ""
+  },
+  "1981510614": {
+    "name": "安羡Suki",
+    "type": "vtuber",
+    "room_id": 1774978243,
+    "face": "/bfs/face/cbaaaaf0110fe18858646d56b61013bd8f011b75.jpg",
     "group_name": ""
   },
   "1982692958": {
@@ -60148,6 +60190,13 @@
     "type": "vtuber",
     "room_id": 31440945,
     "face": "/bfs/face/5579b57c423249ac6692ae2e3ff943790469a502.jpg",
+    "group_name": ""
+  },
+  "3546587097729425": {
+    "name": "白星澈_Astra",
+    "type": "vtuber",
+    "room_id": 1706431731,
+    "face": "/bfs/face/bdfdf47971095fb846ada20ebaa8d66107cda139.jpg",
     "group_name": ""
   },
   "3546587949173427": {
