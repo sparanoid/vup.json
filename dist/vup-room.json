@@ -22704,7 +22704,7 @@
     "name": "海伊Official",
     "type": "vtuber",
     "room_id": 0,
-    "face": "/bfs/face/9e6606fa985a7cef110af0f38419854fcee9905a.jpg",
+    "face": "/bfs/face/8ac7dfef4ec479ae4ea40428538fac3a3c8835d8.jpg",
     "group_name": ""
   },
   "277854028": {
@@ -57525,6 +57525,13 @@
     "face": "/bfs/face/93ed8c85f98230708ff1050e46fc45e9c34016aa.jpg",
     "group_name": ""
   },
+  "3494374681872751": {
+    "name": "苏祁-suki",
+    "type": "vtuber",
+    "room_id": 32601429,
+    "face": "/bfs/face/241d3e148b39c6b6d49ea2e304cdcb00d613b6ff.jpg",
+    "group_name": ""
+  },
   "3494375615105219": {
     "name": "奈尤Nayu",
     "type": "vtuber",
@@ -62096,6 +62103,13 @@
     "face": "/bfs/face/38177cc0f6d5a11de9e39bb8a8479407fc70b2c1.jpg",
     "group_name": ""
   },
+  "3546746976209253": {
+    "name": "友伽利刹那",
+    "type": "vtuber",
+    "room_id": 1769176801,
+    "face": "/bfs/face/01e6536cbf52c64b9b3770ed6e7477ba3a0d73d0.jpg",
+    "group_name": "VirtuaReal"
+  },
   "3546747018152539": {
     "name": "小Bee登xbeed",
     "type": "vtuber",
@@ -64280,6 +64294,13 @@
     "face": "/bfs/face/2886fa3536ae9ead32237c3983096c60c574ab51.jpg",
     "group_name": ""
   },
+  "3546952480328126": {
+    "name": "洛缇YUI",
+    "type": "vtuber",
+    "room_id": 1787122674,
+    "face": "/bfs/face/b82c8d4547b81a8b0d345a748ccad13f446e4afc.jpg",
+    "group_name": ""
+  },
   "3546954162243807": {
     "name": "花祁祁_haki",
     "type": "vtuber",
@@ -64313,6 +64334,13 @@
     "type": "vtuber",
     "room_id": 1746171449,
     "face": "/bfs/face/ce329cb1ebd00494f51a5c102ee78095bbba5c37.jpg",
+    "group_name": ""
+  },
+  "3546956995495968": {
+    "name": "月伶Cynthia",
+    "type": "vtuber",
+    "room_id": 1837270524,
+    "face": "/bfs/face/b6c6a87484bcac72bdd1ba2c70c47025ec4dca8f.jpg",
     "group_name": ""
   },
   "3546957247154900": {
@@ -65233,7 +65261,7 @@
     "group_name": ""
   },
   "3707022178519939": {
-    "name": "晚晚Babe-",
+    "name": "晚晚Babe-小黑猫",
     "type": "vtuber",
     "room_id": 1907441796,
     "face": "/bfs/face/53227aa7b9b0c6336f57c85df727a77d1cf387a9.jpg",
