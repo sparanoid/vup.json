@@ -4270,6 +4270,13 @@
     "group_name": "P.K.S"
   },
   {
+    "uid": 1755331,
+    "name": "星川Haruto",
+    "type": "vtuber",
+    "room": 646245,
+    "group_name": "GravityS Project"
+  },
+  {
     "uid": 1755400,
     "name": "海盐奶糖白露",
     "type": "vtuber",
@@ -12649,6 +12656,13 @@
     "group_name": ""
   },
   {
+    "uid": 13834126,
+    "name": "刘一刀_Ordinary",
+    "type": "vtuber",
+    "room": 133972,
+    "group_name": ""
+  },
+  {
     "uid": 13838369,
     "name": "早月Moon",
     "type": "vtuber",
@@ -19327,6 +19341,13 @@
     "group_name": "叙事者网络Project"
   },
   {
+    "uid": 78885084,
+    "name": "婉翾Xena",
+    "type": "vtuber",
+    "room": 1804467044,
+    "group_name": "幻想社Fantas1A"
+  },
+  {
     "uid": 79169021,
     "name": "伊莱薇Lustdream",
     "type": "vtuber",
@@ -21063,6 +21084,13 @@
     "group_name": ""
   },
   {
+    "uid": 162825501,
+    "name": "喵喵护士莉莉安",
+    "type": "vtuber",
+    "room": 31544370,
+    "group_name": ""
+  },
+  {
     "uid": 163010740,
     "name": "可希Senyo",
     "type": "vtuber",
@@ -22299,6 +22327,13 @@
     "name": "白绮Infinity",
     "type": "vtuber",
     "room": 11258892,
+    "group_name": ""
+  },
+  {
+    "uid": 252342579,
+    "name": "娅卿Ecci",
+    "type": "vtuber",
+    "room": 26838361,
     "group_name": ""
   },
   {
@@ -30776,6 +30811,13 @@
     "name": "天才女仆春日宴",
     "type": "vtuber",
     "room": 24058070,
+    "group_name": ""
+  },
+  {
+    "uid": 486399016,
+    "name": "派露_Momoko_",
+    "type": "vtuber",
+    "room": 1901382545,
     "group_name": ""
   },
   {
@@ -43561,6 +43603,13 @@
     "group_name": ""
   },
   {
+    "uid": 1630337324,
+    "name": "李冉晞_新衣建模中",
+    "type": "vtuber",
+    "room": 1874222747,
+    "group_name": ""
+  },
+  {
     "uid": 1630494154,
     "name": "蔓Aoede",
     "type": "vtuber",
@@ -47948,6 +47997,13 @@
     "type": "vtuber",
     "room": 26145302,
     "group_name": "虚研社"
+  },
+  {
+    "uid": 2046392657,
+    "name": "乐漉roroku",
+    "type": "vtuber",
+    "room": 31684575,
+    "group_name": ""
   },
   {
     "uid": 2048498401,
@@ -52651,7 +52707,7 @@
     "name": "七屿Lynn",
     "type": "vtuber",
     "room": 1850496465,
-    "group_name": ""
+    "group_name": "GravityS Project"
   },
   {
     "uid": 3493142984657132,
@@ -55185,6 +55241,13 @@
     "name": "九茉kuma",
     "type": "vtuber",
     "room": 30083178,
+    "group_name": ""
+  },
+  {
+    "uid": 3493290622060700,
+    "name": "Aukiu",
+    "type": "vtuber",
+    "room": 32562724,
     "group_name": ""
   },
   {
@@ -61908,6 +61971,13 @@
     "group_name": ""
   },
   {
+    "uid": 3546729020394298,
+    "name": "千蚀vita",
+    "type": "vtuber",
+    "room": 1815222606,
+    "group_name": ""
+  },
+  {
     "uid": 3546729368520811,
     "name": "Vedal和Neuro-sama",
     "type": "vtuber",
@@ -63098,6 +63168,13 @@
     "group_name": ""
   },
   {
+    "uid": 3546855992461744,
+    "name": "实生Verdu",
+    "type": "vtuber",
+    "room": 1982720079,
+    "group_name": ""
+  },
+  {
     "uid": 3546856804059245,
     "name": "非与Feiy",
     "type": "vtuber",
@@ -63742,6 +63819,13 @@
     "group_name": ""
   },
   {
+    "uid": 3546898602395716,
+    "name": "芷韵YUNNN",
+    "type": "vtuber",
+    "room": 1741189710,
+    "group_name": ""
+  },
+  {
     "uid": 3546899252512825,
     "name": "山恩_Shine",
     "type": "vtuber",
@@ -63949,21 +64033,21 @@
     "name": "抱眠茸茸",
     "type": "vtuber",
     "room": 1852870740,
-    "group_name": ""
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3546912221301376,
     "name": "铃鹿卷卷",
     "type": "vtuber",
     "room": 1880050526,
-    "group_name": ""
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3546912802212553,
     "name": "久爱薰Kaoru",
     "type": "vtuber",
     "room": 1852878215,
-    "group_name": ""
+    "group_name": "NeoNova_Project"
   },
   {
     "uid": 3546912969984921,
@@ -64470,6 +64554,13 @@
     "group_name": "银潮project(北立交桥)"
   },
   {
+    "uid": 3546969140104117,
+    "name": "蔚蔚小拳拳",
+    "type": "vtuber",
+    "room": 1851761882,
+    "group_name": ""
+  },
+  {
     "uid": 3546971201604245,
     "name": "ReGLOSS_",
     "type": "vtuber",
@@ -64771,6 +64862,13 @@
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   {
+    "uid": 3690984768539483,
+    "name": "游漪_yuu",
+    "type": "vtuber",
+    "room": 1754636408,
+    "group_name": "GravityS Project"
+  },
+  {
     "uid": 3690985466890432,
     "name": "小咪Mevo",
     "type": "vtuber",
@@ -64853,6 +64951,13 @@
     "type": "vtuber",
     "room": 1771408418,
     "group_name": "银潮project(北立交桥)"
+  },
+  {
+    "uid": 3690999725426925,
+    "name": "星依Seii",
+    "type": "vtuber",
+    "room": 1914119322,
+    "group_name": "幻想社Symphony"
   },
   {
     "uid": 3690999912073712,
@@ -65037,6 +65142,13 @@
     "group_name": "GravityS Project"
   },
   {
+    "uid": 3706952697776630,
+    "name": "水無月灯花",
+    "type": "vtuber",
+    "room": 1972877666,
+    "group_name": "GravityS Project"
+  },
+  {
     "uid": 3706954530687917,
     "name": "一只腓崽崽",
     "type": "vtuber",
@@ -65142,11 +65254,25 @@
     "group_name": ""
   },
   {
+    "uid": 3706990738016881,
+    "name": "米菈Miracle",
+    "type": "vtuber",
+    "room": 1905053941,
+    "group_name": ""
+  },
+  {
     "uid": 3706991608335014,
     "name": "天音绮罗",
     "type": "vtuber",
     "room": 1741087170,
     "group_name": "幻想社Symphony"
+  },
+  {
+    "uid": 3706993445439670,
+    "name": "一杪不是秒",
+    "type": "vtuber",
+    "room": 1939171405,
+    "group_name": "GravityS Project"
   },
   {
     "uid": 3706995750210156,
@@ -65217,6 +65343,13 @@
     "type": "vtuber",
     "room": 1700652157,
     "group_name": "幻想社Symphony"
+  },
+  {
+    "uid": 3707013135600076,
+    "name": "雾山雨Ameya",
+    "type": "vtuber",
+    "room": 1755376913,
+    "group_name": ""
   },
   {
     "uid": 3707014177884563,
