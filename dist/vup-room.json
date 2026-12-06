@@ -23708,6 +23708,13 @@
     "face": "/bfs/face/b1dc2459c9e1ad902a160d1738f17393fa336d81.jpg",
     "group_name": ""
   },
+  "312103066": {
+    "name": "神秘猪脚Fan",
+    "type": "vtuber",
+    "room_id": 22900476,
+    "face": "/bfs/face/d00c3471cac2d81ae9cce3eed3b696dca8561aa7.jpg",
+    "group_name": ""
+  },
   "312629802": {
     "name": "简禾he",
     "type": "vtuber",
@@ -24428,6 +24435,13 @@
     "room_id": 23896124,
     "face": "/bfs/face/80099d6e393bedc227a1904d8dfebc5e71dcef7c.jpg",
     "group_name": "kingdomknight"
+  },
+  "341130820": {
+    "name": "腈珏Official",
+    "type": "vtuber",
+    "room_id": 11686675,
+    "face": "/bfs/face/21b2d7234f4dae14f7ab532b22c5ced22a610045.jpg",
+    "group_name": ""
   },
   "341655548": {
     "name": "婳渊ovo",
@@ -59702,6 +59716,13 @@
     "face": "/bfs/face/88f3ea215403e5740fa0ae677b890c4f035952b0.jpg",
     "group_name": ""
   },
+  "3546557165078783": {
+    "name": "小泥Qnini",
+    "type": "vtuber",
+    "room_id": 1880713002,
+    "face": "/bfs/face/f67508eb91b2fa08906374c866ef47980ca499cc.jpg",
+    "group_name": ""
+  },
   "3546557391571433": {
     "name": "亦小满",
     "type": "vtuber",
@@ -64252,6 +64273,13 @@
     "face": "/bfs/face/e03033f0152abd3d9b5d53db4216d519dc3658de.jpg",
     "group_name": ""
   },
+  "3546900861028968": {
+    "name": "媛媛Angel_",
+    "type": "vtuber",
+    "room_id": 1852354720,
+    "face": "/bfs/face/88656bd3a09d3ad21955167466b1537de0d72733.jpg",
+    "group_name": ""
+  },
   "3546901416774522": {
     "name": "春鱼Sakana",
     "type": "vtuber",
@@ -65323,6 +65351,13 @@
     "face": "/bfs/face/766945249fc980abccc2fc0e526402d951baddbb.jpg",
     "group_name": ""
   },
+  "3690982268734228": {
+    "name": "光汐Koki",
+    "type": "vtuber",
+    "room_id": 1837274695,
+    "face": "/bfs/face/0d781dae6276acac4c7695680a71e2edd1fed8c8.jpg",
+    "group_name": ""
+  },
   "3690982660901802": {
     "name": "林粟月sky",
     "type": "vtuber",
@@ -66000,6 +66035,13 @@
     "type": "vtuber",
     "room_id": 1764822069,
     "face": "/bfs/face/4caf8e371293252e91e475532f76574f1ff9dec3.jpg",
+    "group_name": ""
+  },
+  "3707040687983557": {
+    "name": "脑憨憨没有心",
+    "type": "vtuber",
+    "room_id": 1957027724,
+    "face": "/bfs/face/112d7aecb4669ce9806d34378b3a4dc348301e65.jpg",
     "group_name": ""
   },
   "3707041522649598": {
