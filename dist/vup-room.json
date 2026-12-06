@@ -40277,6 +40277,13 @@
     "face": "/bfs/face/e917e4e32c0e90c3a5003a3c3cd8a3f77a0874ab.jpg",
     "group_name": ""
   },
+  "1282675126": {
+    "name": "阿卡诺娅QiuQ",
+    "type": "vtuber",
+    "room_id": 23699305,
+    "face": "/bfs/face/074e2f2323ffa642a73fe63b09b71b089c0452f9.jpg",
+    "group_name": ""
+  },
   "1283985270": {
     "name": "不愿透露姓名的阿包",
     "type": "vtuber",
@@ -65384,6 +65391,13 @@
     "type": "vtuber",
     "room_id": 1783815003,
     "face": "/bfs/face/c1e5e16962965997dea770ecfede0c07033d5f04.jpg",
+    "group_name": ""
+  },
+  "3706927078967812": {
+    "name": "莉噗Lipu",
+    "type": "vtuber",
+    "room_id": 1741181626,
+    "face": "/bfs/face/0e7b5900d16d3f1db2693933203d7ed2b49d6d9b.jpg",
     "group_name": ""
   },
   "3706932347014074": {
