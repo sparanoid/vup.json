@@ -3608,6 +3608,14 @@
     "group_name": ""
   },
   {
+    "uid": 871266,
+    "name": "茶央Chaou",
+    "type": "vtuber",
+    "room": 74818,
+    "face": "/bfs/face/1a9a2dcbdcd4f756bb697a54b20d42d44c46fb77.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 871336,
     "name": "一Lensama一",
     "type": "vtuber",
@@ -5092,7 +5100,7 @@
     "name": "崇光夜熙",
     "type": "vtuber",
     "room": 394681,
-    "face": "/bfs/face/c16a565fc9b76b45b313a1091782cbd9262e6524.jpg",
+    "face": "/bfs/face/0b7d67ba3e23c76be3961a9756a509a00f62406d.jpg",
     "group_name": ""
   },
   {
@@ -8348,7 +8356,7 @@
     "name": "隅成希XiXi",
     "type": "vtuber",
     "room": 4319309,
-    "face": "/bfs/face/afea898178579d588fc122b5f5efbf6beba7bd8c.jpg",
+    "face": "/bfs/face/1abe1b076469f1b7e4911d6e8b81e4e11b7eb18c.jpg",
     "group_name": ""
   },
   {
@@ -13876,7 +13884,7 @@
     "name": "卿玖Jio",
     "type": "vtuber",
     "room": 6411294,
-    "face": "/bfs/face/29ac6b6e2bc10208e3720eceb0efc2dcc0bead35.jpg",
+    "face": "/bfs/face/002bb728b51e401679db9424ba8b439475fc0fbe.jpg",
     "group_name": "纸片人计划"
   },
   {
@@ -72861,6 +72869,14 @@
     "type": "vtuber",
     "room": 1948318339,
     "face": "/bfs/face/a6acd9790da7b6971247a25a8386a65a4a3bcfb5.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3546879948229470,
+    "name": "罗旼_Official",
+    "type": "vtuber",
+    "room": 1978981625,
+    "face": "/bfs/face/056baf55d5012610b3f76fe2176f32e232f9f5c0.jpg",
     "group_name": ""
   },
   {
