@@ -12784,6 +12784,14 @@
     "group_name": ""
   },
   {
+    "uid": 10715075,
+    "name": "X謠ルマX",
+    "type": "vtuber",
+    "room": 130443,
+    "face": "/bfs/face/06ce628af4e43a35324967e4dc8c763a1c8b7255.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 10724753,
     "name": "水野茉可可",
     "type": "vtuber",
@@ -18621,6 +18629,14 @@
     "type": "vtuber",
     "room": 3631354,
     "face": "/bfs/face/1c8cc344ef12f5b32934053efc5096fcf90b3f41.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 28184403,
+    "name": "哆栗dori",
+    "type": "vtuber",
+    "room": 1181054,
+    "face": "/bfs/face/c0e70f9fb31fcfb690c763bf40e2592f79df520e.jpg",
     "group_name": ""
   },
   {
@@ -27149,6 +27165,14 @@
     "type": "vtuber",
     "room": 21240069,
     "face": "/bfs/face/5d497f08d4af3bd43147280d5ae08529c20fe58e.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 315888997,
+    "name": "鹿上コリ",
+    "type": "vtuber",
+    "room": 10533267,
+    "face": "/bfs/face/2bc04e72f08a2754523c0ad9703881e8b504bec3.jpg",
     "group_name": ""
   },
   {
