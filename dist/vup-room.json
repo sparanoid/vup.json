@@ -62026,6 +62026,13 @@
     "face": "/bfs/face/77f412ee711db08945c96744958b927c54deeddf.jpg",
     "group_name": ""
   },
+  "3546711326722444": {
+    "name": "恋雪Yuki",
+    "type": "vtuber",
+    "room_id": 1826340958,
+    "face": "/bfs/face/45d57df6a2ea5efdf3abb2a17a7b9a127bcfa0ec.jpg",
+    "group_name": ""
+  },
   "3546712060725363": {
     "name": "法弥拉",
     "type": "vtuber",
@@ -63230,6 +63237,13 @@
     "face": "/bfs/face/ae8423cee8bba72d460d4bda503b00c76eb1b674.jpg",
     "group_name": ""
   },
+  "3546831069907039": {
+    "name": "小忘vikii",
+    "type": "vtuber",
+    "room_id": 1842984171,
+    "face": "/bfs/face/a1cad94ba0ad5573a9f0e76b3f329757ff948d8c.jpg",
+    "group_name": ""
+  },
   "3546832527427588": {
     "name": "祝予和唤鱼-twikoi",
     "type": "vtuber",
@@ -64222,6 +64236,13 @@
     "type": "vtuber",
     "room_id": 1777643521,
     "face": "/bfs/face/ff09b0052a230fc2d080c9c44a111a415f771670.jpg",
+    "group_name": ""
+  },
+  "3546903314696776": {
+    "name": "白冶nina",
+    "type": "vtuber",
+    "room_id": 1764829518,
+    "face": "/bfs/face/4c658c8600c1b3f2410d45c318103a36205fad96.jpg",
     "group_name": ""
   },
   "3546903350348268": {
