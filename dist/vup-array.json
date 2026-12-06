@@ -27888,6 +27888,14 @@
     "group_name": ""
   },
   {
+    "uid": 337314027,
+    "name": "优布林yobu",
+    "type": "vtuber",
+    "room": 1854312761,
+    "face": "/bfs/face/3f650352578742155467ea960063340b9e392704.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 337827661,
     "name": "陆婉莹GodRiku",
     "type": "vtuber",
@@ -74346,10 +74354,10 @@
   {
     "uid": 3546971205798177,
     "name": "FLOW_GLOW",
-    "type": "vtuber",
+    "type": "group",
     "room": 0,
     "face": "/bfs/face/a5e530c74eb493451e72e2515651be4f4f7adff2.jpg",
-    "group_name": "Hololive"
+    "group_name": ""
   },
   {
     "uid": 3546971335821507,
@@ -74741,6 +74749,14 @@
     "type": "vtuber",
     "room": 1881598656,
     "face": "/bfs/face/553e8abc3b9adb52306862dfb1b8c3b736afb4e7.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3690988065262237,
+    "name": "70_Kirin",
+    "type": "vtuber",
+    "room": 1817610040,
+    "face": "/bfs/face/3cf8093a7a3d7ca2020925399e8a6a0d1fb4f2a6.jpg",
     "group_name": ""
   },
   {
@@ -75669,7 +75685,7 @@
     "type": "vtuber",
     "room": 0,
     "face": "/bfs/face/19442f9e47c17ea765998c44f9a4712e3e3f8c60.jpg",
-    "group_name": "Hololive"
+    "group_name": "hololive DEV_IS FLOW GLOW"
   },
   {
     "uid": 3747575433792411,

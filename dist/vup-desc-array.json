@@ -31374,6 +31374,15 @@
     "group_name": ""
   },
   {
+    "uid": 337314027,
+    "name": "优布林yobu",
+    "type": "vtuber",
+    "room": 1854312761,
+    "face": "/bfs/face/3f650352578742155467ea960063340b9e392704.jpg",
+    "sign": "很不高兴认识你，性别什么的随你了，这里是优布林，直播time:20:00-22:30（除周一）粉丝群297213289",
+    "group_name": ""
+  },
+  {
     "uid": 337827661,
     "name": "陆婉莹GodRiku",
     "type": "vtuber",
@@ -83639,11 +83648,11 @@
   {
     "uid": 3546971205798177,
     "name": "FLOW_GLOW",
-    "type": "vtuber",
+    "type": "group",
     "room": 0,
     "face": "/bfs/face/a5e530c74eb493451e72e2515651be4f4f7adff2.jpg",
     "sign": "hololive DEV_IS 旗下的音乐艺人系 VTuber 团体 FLOW GLOW 官方账号",
-    "group_name": "Hololive"
+    "group_name": ""
   },
   {
     "uid": 3546971335821507,
@@ -84084,6 +84093,15 @@
     "room": 1881598656,
     "face": "/bfs/face/553e8abc3b9adb52306862dfb1b8c3b736afb4e7.jpg",
     "sign": "一直游到海水变蓝 网易云:YukiMeow 私皮形象已注册版权 ×抄袭 ×ai",
+    "group_name": ""
+  },
+  {
+    "uid": 3690988065262237,
+    "name": "70_Kirin",
+    "type": "vtuber",
+    "room": 1817610040,
+    "face": "/bfs/face/3cf8093a7a3d7ca2020925399e8a6a0d1fb4f2a6.jpg",
+    "sign": "【V托班_Vtupia】山海经不是食谱，但我可以给你捉其他神兽！",
     "group_name": ""
   },
   {
@@ -85128,7 +85146,7 @@
     "room": 0,
     "face": "/bfs/face/19442f9e47c17ea765998c44f9a4712e3e3f8c60.jpg",
     "sign": "hololive所属组合FLOW GLOW成员水宮枢的官方账号。しゅぴしゅわ〜！\n",
-    "group_name": "Hololive"
+    "group_name": "hololive DEV_IS FLOW GLOW"
   },
   {
     "uid": 3747575433792411,

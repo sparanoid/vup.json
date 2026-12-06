@@ -24402,6 +24402,13 @@
     "group_name": ""
   },
   {
+    "uid": 337314027,
+    "name": "优布林yobu",
+    "type": "vtuber",
+    "room": 1854312761,
+    "group_name": ""
+  },
+  {
     "uid": 337827661,
     "name": "陆婉莹GodRiku",
     "type": "vtuber",
@@ -65053,9 +65060,9 @@
   {
     "uid": 3546971205798177,
     "name": "FLOW_GLOW",
-    "type": "vtuber",
+    "type": "group",
     "room": 0,
-    "group_name": "Hololive"
+    "group_name": ""
   },
   {
     "uid": 3546971335821507,
@@ -65398,6 +65405,13 @@
     "name": "早间由纪yuki",
     "type": "vtuber",
     "room": 1881598656,
+    "group_name": ""
+  },
+  {
+    "uid": 3690988065262237,
+    "name": "70_Kirin",
+    "type": "vtuber",
+    "room": 1817610040,
     "group_name": ""
   },
   {
@@ -66210,7 +66224,7 @@
     "name": "水宫枢Official",
     "type": "vtuber",
     "room": 0,
-    "group_name": "Hololive"
+    "group_name": "hololive DEV_IS FLOW GLOW"
   },
   {
     "uid": 3747575433792411,
