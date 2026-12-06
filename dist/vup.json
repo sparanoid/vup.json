@@ -7762,6 +7762,13 @@
     "face": "/bfs/face/b465fb0757f847b318d9b41693ed623ae6a90783.jpg",
     "group_name": ""
   },
+  "4902572": {
+    "name": "-天使瞑-",
+    "type": "vtuber",
+    "room": 1451448,
+    "face": "/bfs/face/4e9a44fcb24c049085a95addf850ef45691b03a9.jpg",
+    "group_name": ""
+  },
   "4903038": {
     "name": "戌亥の造梦坊",
     "type": "vtuber",
@@ -24470,6 +24477,13 @@
     "room": 13661923,
     "face": "/bfs/face/2580f8a04e05977d667198f675cd3b0dc218a47e.jpg",
     "group_name": "V-dol事务所"
+  },
+  "343944024": {
+    "name": "三叶咕",
+    "type": "vtuber",
+    "room": 1791694062,
+    "face": "/bfs/face/b496df2d2845359365000994437f58dea3b2acd0.jpg",
+    "group_name": ""
   },
   "345327849": {
     "name": "白月末不吃糖",
@@ -57721,6 +57735,13 @@
     "face": "/bfs/face/1d49251440aaa18720656243cd0bbc86c6d71d91.jpg",
     "group_name": ""
   },
+  "3494372991568491": {
+    "name": "昼眠Moon",
+    "type": "vtuber",
+    "room": 32227859,
+    "face": "/bfs/face/b0468c5d8b5b63790f4c5ae3fc3ff4b669d12613.jpg",
+    "group_name": ""
+  },
   "3494373029316794": {
     "name": "银鸢Kin",
     "type": "vtuber",
@@ -64700,6 +64721,13 @@
     "face": "/bfs/face/6b6c168eb996703fc3d1e8f34a89b3f3d89889a3.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
+  "3546948980181286": {
+    "name": "-Emana-",
+    "type": "vtuber",
+    "room": 1777488731,
+    "face": "/bfs/face/ab4438c9e81f77d687c923c327bed201110f3586.jpg",
+    "group_name": ""
+  },
   "3546949340891241": {
     "name": "爱気值",
     "type": "vtuber",
@@ -65665,6 +65693,13 @@
     "room": 1939171405,
     "face": "/bfs/face/f7513be5b069b2c0e0bd018523e8c3829ba576db.jpg",
     "group_name": "GravityS Project"
+  },
+  "3706995173492834": {
+    "name": "千夜澪Mio",
+    "type": "vtuber",
+    "room": 1703951670,
+    "face": "/bfs/face/eb15e1bc3828ae21b2e84f1d783508f2929c5a20.jpg",
+    "group_name": ""
   },
   "3706995750210156": {
     "name": "久远澪00",
