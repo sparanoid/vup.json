@@ -1259,6 +1259,13 @@
     "face": "/bfs/face/9b44d4c9b5db317456cba9eb602b807c0a3c3b6b.jpg",
     "group_name": ""
   },
+  "317302": {
+    "name": "霾子提不起劲",
+    "type": "vtuber",
+    "room_id": 19473,
+    "face": "/bfs/face/187ebf00ec10a2f8506cbb819f956a70cfce8391.jpg",
+    "group_name": ""
+  },
   "320111": {
     "name": "凛可_Paradise",
     "type": "vtuber",
@@ -10086,6 +10093,13 @@
     "face": "/bfs/face/1d72ae08604ac75c06f3f25d2ca6a46d7e42e1c6.jpg",
     "group_name": "ChaosLiveSprout"
   },
+  "8384589": {
+    "name": "芙内巫斯Rlyeh",
+    "type": "vtuber",
+    "room_id": 3295853,
+    "face": "/bfs/face/df7be23e22b229db64afea7844a975263a0dc9ec.jpg",
+    "group_name": "圣魔社SeiMa"
+  },
   "8405021": {
     "name": "雪酪鲨鱼",
     "type": "vtuber",
@@ -12765,6 +12779,13 @@
     "type": "vtuber",
     "room_id": 673353,
     "face": "/bfs/face/91bde8dd354e336016ba0a58f480a72ab264926d.webp",
+    "group_name": ""
+  },
+  "13870932": {
+    "name": "泪弦Leixian",
+    "type": "vtuber",
+    "room_id": 10065895,
+    "face": "/bfs/face/39f38d5750d7153b52458ffb253ee2c273413c84.jpg",
     "group_name": ""
   },
   "13886943": {
@@ -25374,6 +25395,13 @@
     "face": "/bfs/face/9f3f19b7e3a51d70ce211e4cd9e2609919260575.jpg",
     "group_name": "VirtuaReal"
   },
+  "371024930": {
+    "name": "莉萝Lilo_",
+    "type": "vtuber",
+    "room_id": 1874804706,
+    "face": "/bfs/face/24e3709e02f3a5b91d93980f4e45252e542e29cc.jpg",
+    "group_name": ""
+  },
   "371691012": {
     "name": "PaletteProject",
     "type": "vtuber",
@@ -29951,6 +29979,13 @@
     "room_id": 22992234,
     "face": "/bfs/face/214e7b7334499f05d550c9a079bd5b9bd876dd12.jpg",
     "group_name": "光年神话"
+  },
+  "473356184": {
+    "name": "春鹤穗也",
+    "type": "vtuber",
+    "room_id": 1756750486,
+    "face": "/bfs/face/c2e3301716e0ad6edc2f02d127cf04bab7611bdc.jpg",
+    "group_name": "幻想社Symphony"
   },
   "473590079": {
     "name": "音無otonashii",
@@ -51120,6 +51155,13 @@
     "face": "/bfs/face/91ac20994b47ff8b96dc0b0f7c823266c9d28393.jpg",
     "group_name": ""
   },
+  "3493107939150057": {
+    "name": "蓝布拉Lambra",
+    "type": "vtuber",
+    "room_id": 1967210476,
+    "face": "/bfs/face/6e42721e650afa66df6ad8cda4161bade9e5e9e0.jpg",
+    "group_name": "幻想社Symphony"
+  },
   "3493108234848744": {
     "name": "角角_jiojio",
     "type": "vtuber",
@@ -52617,6 +52659,13 @@
     "room_id": 27167915,
     "face": "/bfs/face/620396cbd8fabc0ff6e3ef3e262a1a7b0d251969.jpg",
     "group_name": ""
+  },
+  "3493137871800827": {
+    "name": "芝士塔亚Taya",
+    "type": "vtuber",
+    "room_id": 1791266768,
+    "face": "/bfs/face/b094e72e8297e700ce8b048238b39f7cbcd17a9c.jpg",
+    "group_name": "幻想社Symphony"
   },
   "3493137926326590": {
     "name": "mikary",
@@ -58931,6 +58980,13 @@
     "room_id": 1919120920,
     "face": "/bfs/face/8c5637367e99995fed4ff75a96521099c1477111.jpg",
     "group_name": ""
+  },
+  "3546375667059146": {
+    "name": "安鹭_Anlu",
+    "type": "vtuber",
+    "room_id": 1911416502,
+    "face": "/bfs/face/ffd1c0cc02c08224517f1ca7ffa2526d153549a0.jpg",
+    "group_name": "幻想社Symphony"
   },
   "3546375839025362": {
     "name": "鹬一YUI",
@@ -65281,6 +65337,13 @@
     "face": "/bfs/face/b8ad10e8b648c290901338d1c048652432fc7e5c.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
+  "3690983613008060": {
+    "name": "莓可Miico",
+    "type": "vtuber",
+    "room_id": 1939976158,
+    "face": "/bfs/face/ada91665990ea9d15172a5068dea8e227e71a69f.jpg",
+    "group_name": ""
+  },
   "3690984768539483": {
     "name": "游漪_yuu",
     "type": "vtuber",
@@ -65512,6 +65575,13 @@
     "face": "/bfs/face/bce45cb0698b18b54477e8463dadaaecad151d7b.jpg",
     "group_name": ""
   },
+  "3706940037270294": {
+    "name": "昼彩Hiru",
+    "type": "vtuber",
+    "room_id": 1819689268,
+    "face": "/bfs/face/3ca01c974b762e8d5c57a1e9001eab1b37023786.jpg",
+    "group_name": "幻想社Symphony"
+  },
   "3706940087601786": {
     "name": "羊娘咩咩-ASMR",
     "type": "vtuber",
@@ -65714,6 +65784,13 @@
     "room_id": 1939171405,
     "face": "/bfs/face/f7513be5b069b2c0e0bd018523e8c3829ba576db.jpg",
     "group_name": "GravityS Project"
+  },
+  "3706994559028015": {
+    "name": "约修亚Yocia",
+    "type": "vtuber",
+    "room_id": 1951472018,
+    "face": "/bfs/face/0db04d476d6cdee206b7e6dc36c48862ed024781.jpg",
+    "group_name": ""
   },
   "3706995173492834": {
     "name": "千夜澪Mio",
