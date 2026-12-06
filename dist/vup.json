@@ -15133,6 +15133,13 @@
     "face": "/bfs/face/543fdca70d29e92fa98702ad5a56d68023790948.jpg",
     "group_name": ""
   },
+  "22427085": {
+    "name": "江麟儿Official",
+    "type": "vtuber",
+    "room": 3379861,
+    "face": "/bfs/face/a05c1699afc9f8af8d8769d23472a14fa754b82a.jpg",
+    "group_name": ""
+  },
   "22432713": {
     "name": "水银_Shianne",
     "type": "vtuber",
@@ -15564,7 +15571,7 @@
     "name": "爱礼礼Airy",
     "type": "vtuber",
     "room": 1342469,
-    "face": "/bfs/face/56028e07b0f3bb8a15630817d1c962783b648d2d.jpg",
+    "face": "/bfs/face/db1005ca8d6a8cb97be88845e0ccb4d31390a67d.jpg",
     "group_name": ""
   },
   "24003005": {
@@ -22245,6 +22252,13 @@
     "face": "/bfs/face/ded1745843dcbe1958e2008fa7c1c975a0fbc274.jpg",
     "group_name": ""
   },
+  "242173295": {
+    "name": "椰夏甲醇CocoMetha",
+    "type": "vtuber",
+    "room": 24614711,
+    "face": "/bfs/face/2c4325bba1b10805c0723577d8f6b0f5cd707c33.jpg",
+    "group_name": ""
+  },
   "242308740": {
     "name": "精神状态_正常",
     "type": "vtuber",
@@ -23292,7 +23306,7 @@
     "name": "海葵Noah",
     "type": "vtuber",
     "room": 23752910,
-    "face": "/bfs/face/0d00e8a7c1096ca05a349c1cae0e736f33e92efe.jpg",
+    "face": "/bfs/face/97f8b97c0d8b859e31015222ad3909918093e917.jpg",
     "group_name": ""
   },
   "295212657": {
@@ -29501,7 +29515,7 @@
     "name": "秋蒂Q",
     "type": "vtuber",
     "room": 22163937,
-    "face": "/bfs/face/2b4aa544cd5a9206a893ff02a0e258f70b7606df.jpg",
+    "face": "/bfs/face/7e15def3e5047b0ca0aebecf03bdb7eeb537216c.jpg",
     "group_name": ""
   },
   "455916618": {
@@ -41901,6 +41915,13 @@
     "face": "/bfs/face/b28b5f0d3d589ab6548704a2cc3f6135119c5cc6.jpg",
     "group_name": ""
   },
+  "1442974739": {
+    "name": "伍英华",
+    "type": "vtuber",
+    "room": 1817725289,
+    "face": "/bfs/face/2a52c015d0b169371786e95d7ac81373aa54faaa.jpg",
+    "group_name": ""
+  },
   "1444808410": {
     "name": "犽月Kitsuki",
     "type": "vtuber",
@@ -52349,7 +52370,7 @@
     "name": "熏熏子channel",
     "type": "vtuber",
     "room": 27112239,
-    "face": "/bfs/face/98f575eeba1a7ea181a7428585ab2912f1aefe1d.jpg",
+    "face": "/bfs/face/22def9f1e56f1ad9040302d28452ba4362bf1ec0.jpg",
     "group_name": ""
   },
   "3493135852243543": {
@@ -60112,7 +60133,7 @@
     "name": "幼花yola",
     "type": "vtuber",
     "room": 31413668,
-    "face": "/bfs/face/510fb3ae6ab30690e4f2d7be51eef03032d38434.jpg",
+    "face": "/bfs/face/b4070d28c736101977c0dfa2a2413cb5cac1cc42.jpg",
     "group_name": ""
   },
   "3546585239652561": {
@@ -64399,6 +64420,13 @@
     "face": "/bfs/face/f093690f08f46beb83ae86d219f084a7ce425fe7.jpg",
     "group_name": ""
   },
+  "3546924919557088": {
+    "name": "小辺_Daox",
+    "type": "vtuber",
+    "room": 1851760723,
+    "face": "/bfs/face/9b1bfe42178908c22673ea1e719fb5307e23b185.jpg",
+    "group_name": ""
+  },
   "3546928038022021": {
     "name": "钻宝",
     "type": "vtuber",
@@ -64606,7 +64634,7 @@
     "name": "知子星",
     "type": "vtuber",
     "room": 1906089471,
-    "face": "/bfs/face/f9d169830f047393d727144e0965ac6ee4056cc2.jpg",
+    "face": "/bfs/face/6b6c168eb996703fc3d1e8f34a89b3f3d89889a3.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   "3546949340891241": {
@@ -64784,11 +64812,18 @@
     "face": "/bfs/face/2705b409262f813c76dd54f53acde5038946f474.jpg",
     "group_name": ""
   },
+  "3546963599428154": {
+    "name": "雾坂留",
+    "type": "vtuber",
+    "room": 1883376163,
+    "face": "/bfs/face/5697ba49ad014199ae048b93c17af7ff29bf8000.jpg",
+    "group_name": ""
+  },
   "3546963752519731": {
     "name": "好好睡觉好好吃饭再见",
     "type": "vtuber",
     "room": 1926783677,
-    "face": "/bfs/face/956888a4cdfc26045406d4b2347ea19b963ff47e.jpg",
+    "face": "/bfs/face/d40a93db4e01db7f8b37cb322cefdecea68df3d3.jpg",
     "group_name": ""
   },
   "3546966682241148": {
@@ -65117,7 +65152,7 @@
     "name": "林大王ouo",
     "type": "vtuber",
     "room": 1843688340,
-    "face": "/bfs/face/d79f7591d5354990e4607b08671cfda970e3c8de.jpg",
+    "face": "/bfs/face/b8ad10e8b648c290901338d1c048652432fc7e5c.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   "3690984768539483": {
@@ -65537,7 +65572,7 @@
     "name": "天音绮罗",
     "type": "vtuber",
     "room": 1741087170,
-    "face": "/bfs/face/c3c7ebaa6e4421e06e6d6c9a055b5bfc4828f13f.jpg",
+    "face": "/bfs/face/a6e3a76e954e8ec59a38760b7cd04680796d0379.jpg",
     "group_name": "幻想社Symphony"
   },
   "3706993445439670": {
@@ -65685,6 +65720,13 @@
     "type": "vtuber",
     "room": 1876314183,
     "face": "/bfs/face/6ce6344bf2f0220cc13ba3877bae2f3504c46885.jpg",
+    "group_name": ""
+  },
+  "3707024326003613": {
+    "name": "啵米bomi",
+    "type": "vtuber",
+    "room": 1943676629,
+    "face": "/bfs/face/6b3aedebad3a2fa94fc5bcba25ea97962a1e8e2a.jpg",
     "group_name": ""
   },
   "3707024988703619": {
