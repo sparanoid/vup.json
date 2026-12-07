@@ -8595,6 +8595,13 @@
     "face": "/bfs/face/f6ab389dcd3801561aeda941336c30113120003a.jpg",
     "group_name": ""
   },
+  "6129393": {
+    "name": "顾俟不咕咕",
+    "type": "vtuber",
+    "room_id": 9308312,
+    "face": "/bfs/face/21e6423ef8b9783c317fe5cddab549b65df65f92.jpg",
+    "group_name": ""
+  },
   "6141432": {
     "name": "优礼子Ghaast",
     "type": "vtuber",
@@ -15923,6 +15930,13 @@
     "room_id": 9111718,
     "face": "/bfs/face/9dafb64fe367c25d7420b60a6250e7b67102239b.jpg",
     "group_name": ""
+  },
+  "25374654": {
+    "name": "年糕一天睡229个小时",
+    "type": "vtuber",
+    "room_id": 2715233,
+    "face": "/bfs/face/3d1b0d66eb97234a0094c30ebec005e6112fade0.jpg",
+    "group_name": "纸片人计划"
   },
   "25378423": {
     "name": "天音りりあOfficial",
@@ -25156,6 +25170,13 @@
     "room_id": 13993127,
     "face": "/bfs/face/8adcb86284012b1c9569eb058376b2c508119078.jpg",
     "group_name": "winks"
+  },
+  "360185852": {
+    "name": "音無詩千弥",
+    "type": "vtuber",
+    "room_id": 1829748464,
+    "face": "/bfs/face/ea54828dffe37de5d80f7348c4a0ce053a693f90.jpg",
+    "group_name": ""
   },
   "360213358": {
     "name": "啊脑A_Nao",
