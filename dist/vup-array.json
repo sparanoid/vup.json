@@ -22056,6 +22056,14 @@
     "group_name": ""
   },
   {
+    "uid": 73283161,
+    "name": "元宝io_official",
+    "type": "vtuber",
+    "room": 1892860851,
+    "face": "/bfs/face/2b96e767bf41f88c4ac08163b817657ae7d2e6a6.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 73368479,
     "name": "神谷ねこ搬运组",
     "type": "vtuber",
@@ -30229,6 +30237,14 @@
     "type": "vtuber",
     "room": 22092067,
     "face": "/bfs/face/b67ace95df1ace7fcb09a945b0533857a0fb53f7.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 393610240,
+    "name": "莳萘qwq",
+    "type": "vtuber",
+    "room": 25353127,
+    "face": "/bfs/face/96a64d73178f3437a51e104072ddbd13c891cbb6.jpg",
     "group_name": ""
   },
   {
@@ -68101,6 +68117,14 @@
     "type": "vtuber",
     "room": 30943044,
     "face": "/bfs/face/a6ddf5d713b1339834f1df97b1c664af2170770b.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3546391257286663,
+    "name": "塔塔开Taki",
+    "type": "vtuber",
+    "room": 30924973,
+    "face": "/bfs/face/acfb993b43d8ab46faef4a57a44ccacfd9eab455.jpg",
     "group_name": ""
   },
   {
