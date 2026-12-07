@@ -15360,6 +15360,14 @@
     "group_name": ""
   },
   {
+    "uid": 15453476,
+    "name": "多多大馍王",
+    "type": "vtuber",
+    "room": 22143570,
+    "face": "/bfs/face/193474022a23c22c0c819b0dd67721bae6074ca6.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 15456227,
     "name": "六角Rokkaku",
     "type": "vtuber",
@@ -74342,6 +74350,14 @@
     "room": 1993206531,
     "face": "/bfs/face/85c32e49d3e78a2861488688a2c1aa78c9a766f1.jpg",
     "group_name": ""
+  },
+  {
+    "uid": 3546959207991817,
+    "name": "春爱Fuji",
+    "type": "vtuber",
+    "room": 1812806001,
+    "face": "/bfs/face/2f2f3a2b24860b086d84a8548cecb496e08eef7a.jpg",
+    "group_name": "Re.Eden伊甸园"
   },
   {
     "uid": 3546959558216017,
