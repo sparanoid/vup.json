@@ -42881,12 +42881,6 @@
     "room": 26461540,
     "group_name": ""
   },
-  "3461579953671109": {
-    "name": "来小福Femia",
-    "type": "vtuber",
-    "room": 27822612,
-    "group_name": ""
-  },
   "3461580536679215": {
     "name": "我是你的呼吸nzj",
     "type": "vtuber",
@@ -54443,6 +54437,12 @@
     "room": 1874801174,
     "group_name": ""
   },
+  "3546845330541044": {
+    "name": "春野未花Mika",
+    "type": "vtuber",
+    "room": 1738161245,
+    "group_name": "银河跃迁PHG(本社)"
+  },
   "3546845341026378": {
     "name": "Mausleeps官方频道",
     "type": "vtuber",
@@ -54526,6 +54526,12 @@
     "type": "vtuber",
     "room": 1972730463,
     "group_name": ""
+  },
+  "3546853792549678": {
+    "name": "夏川心爱Cocoa",
+    "type": "vtuber",
+    "room": 1737900185,
+    "group_name": "银河跃迁PHG(本社)"
   },
   "3546854516066477": {
     "name": "Siro0",

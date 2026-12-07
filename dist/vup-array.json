@@ -57176,14 +57176,6 @@
     "group_name": ""
   },
   {
-    "uid": 3461579953671109,
-    "name": "来小福Femia",
-    "type": "vtuber",
-    "room": 27822612,
-    "face": "/bfs/face/42b58c60e96946471d4dec7a46396a30da6b91c2.jpg",
-    "group_name": ""
-  },
-  {
     "uid": 3461580536679215,
     "name": "我是你的呼吸nzj",
     "type": "vtuber",
@@ -72592,6 +72584,14 @@
     "group_name": ""
   },
   {
+    "uid": 3546845330541044,
+    "name": "春野未花Mika",
+    "type": "vtuber",
+    "room": 1738161245,
+    "face": "/bfs/face/d5fd4a2a504375b0079494578481a452a75753cb.jpg",
+    "group_name": "银河跃迁PHG(本社)"
+  },
+  {
     "uid": 3546845341026378,
     "name": "Mausleeps官方频道",
     "type": "vtuber",
@@ -72702,6 +72702,14 @@
     "room": 1972730463,
     "face": "/bfs/face/f5230fd022047f0935f065f3144a76cee53368f1.jpg",
     "group_name": ""
+  },
+  {
+    "uid": 3546853792549678,
+    "name": "夏川心爱Cocoa",
+    "type": "vtuber",
+    "room": 1737900185,
+    "face": "/bfs/face/d7fab7a4d46f8bfcb3edaae2c6fd797e9b5f252c.jpg",
+    "group_name": "银河跃迁PHG(本社)"
   },
   {
     "uid": 3546854516066477,
