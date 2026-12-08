@@ -12532,7 +12532,7 @@
     "name": "七曜日-蓝风LanFsama",
     "type": "vtuber",
     "room": 53442,
-    "face": "/bfs/face/52b71afe40a157e1c5e3118721d18154ff0cdc0b.jpg",
+    "face": "/bfs/face/b6bcbe533b842036e18642725a5a726338ac7cda.jpg",
     "group_name": ""
   },
   {
@@ -30565,6 +30565,14 @@
     "type": "vtuber",
     "room": 32037432,
     "face": "/bfs/face/0467997e482173abec31203a6e575d0041bf125d.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 397723685,
+    "name": "屁桃夹子-",
+    "type": "vtuber",
+    "room": 31638673,
+    "face": "/bfs/face/4efb5e24f427889d4aaed7548b60879abd09b4fc.jpg",
     "group_name": ""
   },
   {
