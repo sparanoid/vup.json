@@ -18336,6 +18336,14 @@
     "group_name": ""
   },
   {
+    "uid": 25727473,
+    "name": "早鹿_Hayashika",
+    "type": "vtuber",
+    "room": 1756757905,
+    "face": "/bfs/face/6e49df2d6d0fe4568db0a35c8a1e87b039c998b4.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 25811491,
     "name": "什么小甜",
     "type": "vtuber",
@@ -74101,6 +74109,14 @@
     "type": "vtuber",
     "room": 1740575912,
     "face": "/bfs/face/28734d06eb22edf48324f8c9ba72ac24117a16ef.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3546935673752175,
+    "name": "小椿遥",
+    "type": "vtuber",
+    "room": 1777484267,
+    "face": "/bfs/face/15c5f442abfde0d9fd1374b846d63c10949103df.jpg",
     "group_name": ""
   },
   {
