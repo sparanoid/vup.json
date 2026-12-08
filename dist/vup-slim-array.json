@@ -32438,13 +32438,6 @@
     "group_name": ""
   },
   {
-    "uid": 510189715,
-    "name": "米游姬",
-    "type": "vtuber",
-    "room": 23180331,
-    "group_name": ""
-  },
-  {
     "uid": 510456271,
     "name": "早樱苒",
     "type": "vtuber",
@@ -65142,6 +65135,13 @@
     "group_name": ""
   },
   {
+    "uid": 3546967711943022,
+    "name": "吟星Lucky",
+    "type": "vtuber",
+    "room": 1859178126,
+    "group_name": ""
+  },
+  {
     "uid": 3546968292854376,
     "name": "星野白玲",
     "type": "vtuber",
@@ -66105,6 +66105,13 @@
     "name": "啵米bomi",
     "type": "vtuber",
     "room": 1943676629,
+    "group_name": ""
+  },
+  {
+    "uid": 3707024510552805,
+    "name": "冬雾_kiri",
+    "type": "vtuber",
+    "room": 1949301784,
     "group_name": ""
   },
   {

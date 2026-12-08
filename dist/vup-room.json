@@ -32437,13 +32437,6 @@
     "face": "/bfs/face/71983a8d561c0a4d8c63c898d68bb6216d6777a5.jpg",
     "group_name": ""
   },
-  "510189715": {
-    "name": "米游姬",
-    "type": "vtuber",
-    "room_id": 23180331,
-    "face": "/bfs/face/4d682a5b304fc52681d712df0635d276d51044a7.jpg",
-    "group_name": ""
-  },
   "510456271": {
     "name": "早樱苒",
     "type": "vtuber",
@@ -65141,6 +65134,13 @@
     "face": "/bfs/face/4221f853025516671e20a044b86a4d733a4536f3.jpg",
     "group_name": ""
   },
+  "3546967711943022": {
+    "name": "吟星Lucky",
+    "type": "vtuber",
+    "room_id": 1859178126,
+    "face": "/bfs/face/7adbd5a8329ac3458ae188e32fca4619c2371999.jpg",
+    "group_name": ""
+  },
   "3546968292854376": {
     "name": "星野白玲",
     "type": "vtuber",
@@ -66105,6 +66105,13 @@
     "type": "vtuber",
     "room_id": 1943676629,
     "face": "/bfs/face/6b3aedebad3a2fa94fc5bcba25ea97962a1e8e2a.jpg",
+    "group_name": ""
+  },
+  "3707024510552805": {
+    "name": "冬雾_kiri",
+    "type": "vtuber",
+    "room_id": 1949301784,
+    "face": "/bfs/face/373754ca850e4362c3bb84c2707b8bcc597a27c5.jpg",
     "group_name": ""
   },
   "3707024988703619": {

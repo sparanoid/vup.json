@@ -41706,15 +41706,6 @@
     "group_name": ""
   },
   {
-    "uid": 510189715,
-    "name": "米游姬",
-    "type": "vtuber",
-    "room": 23180331,
-    "face": "/bfs/face/4d682a5b304fc52681d712df0635d276d51044a7.jpg",
-    "sign": "没错，是我，我就是米游社大BOSS！",
-    "group_name": ""
-  },
-  {
     "uid": 510456271,
     "name": "早樱苒",
     "type": "vtuber",
@@ -83754,6 +83745,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546967711943022,
+    "name": "吟星Lucky",
+    "type": "vtuber",
+    "room": 1859178126,
+    "face": "/bfs/face/7adbd5a8329ac3458ae188e32fca4619c2371999.jpg",
+    "sign": "【元气新v】来自音来星的喵喵吟星，可以帮我一起拯救音来星嘛直播时间下午3点～",
+    "group_name": ""
+  },
+  {
     "uid": 3546968292854376,
     "name": "星野白玲",
     "type": "vtuber",
@@ -84993,6 +84993,15 @@
     "room": 1943676629,
     "face": "/bfs/face/6b3aedebad3a2fa94fc5bcba25ea97962a1e8e2a.jpg",
     "sign": "<EDEN>所属  偷吃小鱼干被老大逮捕的咕咕嘎嘎一只！早八出没！鱼干...你在癞痢..",
+    "group_name": ""
+  },
+  {
+    "uid": 3707024510552805,
+    "name": "冬雾_kiri",
+    "type": "vtuber",
+    "room": 1949301784,
+    "face": "/bfs/face/373754ca850e4362c3bb84c2707b8bcc597a27c5.jpg",
+    "sign": "落在你掌心的第一片雪花❄️ 我叫白川冬雾，很高兴认识你。\n禁言通知群：962758167",
     "group_name": ""
   },
   {
