@@ -49412,6 +49412,13 @@
     "face": "/bfs/face/a09eea4efbd446cd98442e3c191f91a64710a1f2.jpg",
     "group_name": "NHOTBOT"
   },
+  "2140390998": {
+    "name": "咩咩妍er",
+    "type": "vtuber",
+    "room": 31663360,
+    "face": "/bfs/face/1ecbed1aacd5e318719b68f93f57ac4d32975638.jpg",
+    "group_name": ""
+  },
   "2140412037": {
     "name": "晨悠光",
     "type": "vtuber",
@@ -60843,6 +60850,13 @@
     "face": "/bfs/face/6f6f6eaa8bf60782cfef0ce9079955229562dd34.jpg",
     "group_name": ""
   },
+  "3546611030427892": {
+    "name": "白绎Yiyi",
+    "type": "vtuber",
+    "room": 1911410525,
+    "face": "/bfs/face/b0ceec69ec665db3c086b2e9bd40d57cd48ee928.jpg",
+    "group_name": "圣魔社SeiMa"
+  },
   "3546611269503460": {
     "name": "芷羽s",
     "type": "vtuber",
@@ -61009,6 +61023,13 @@
     "type": "vtuber",
     "room": 32137671,
     "face": "/bfs/face/15da3efb3b028ad0f6fbea9bed2c4c6bb80760dd.jpg",
+    "group_name": ""
+  },
+  "3546624569641828": {
+    "name": "小哼叽ですー喵ー",
+    "type": "vtuber",
+    "room": 1762768639,
+    "face": "/bfs/face/fe3654ed74f772d241b97defbfcc5c43edc57549.jpg",
     "group_name": ""
   },
   "3546626599684797": {
