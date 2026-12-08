@@ -30448,6 +30448,14 @@
     "group_name": ""
   },
   {
+    "uid": 396229739,
+    "name": "-克莱因klein-",
+    "type": "vtuber",
+    "room": 24710119,
+    "face": "/bfs/face/bbfa2e1db218b75d9a2130117d8817c6643825df.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 396316042,
     "name": "羽咲Rabi_Official",
     "type": "vtuber",
@@ -32141,6 +32149,14 @@
     "type": "vtuber",
     "room": 21603945,
     "face": "/bfs/face/812d9ea6f3420d5c58ff455408275563f03fb861.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 424010371,
+    "name": "天河Archer",
+    "type": "vtuber",
+    "room": 1753113917,
+    "face": "/bfs/face/b6c3e85edfb967abea0c689bcaf77997e05b3af5.jpg",
     "group_name": ""
   },
   {
