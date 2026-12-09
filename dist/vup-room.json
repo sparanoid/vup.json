@@ -61620,6 +61620,13 @@
     "face": "/bfs/face/c2e423555af53ed3d7fe137d11bc87f94567c45f.jpg",
     "group_name": ""
   },
+  "3546663429868256": {
+    "name": "怂哆咪",
+    "type": "vtuber",
+    "room_id": 1943674669,
+    "face": "/bfs/face/bcd9acf34ad2ca8ebbeda380601723069f4096a3.jpg",
+    "group_name": ""
+  },
   "3546663811549900": {
     "name": "伊莫可Imoko",
     "type": "vtuber",
@@ -66385,6 +66392,13 @@
     "type": "vtuber",
     "room_id": 1751764694,
     "face": "/bfs/face/1533bf4e0f410ede0b389959c734aa32446e0630.jpg",
+    "group_name": ""
+  },
+  "3707044974561529": {
+    "name": "玄色望nozomi",
+    "type": "vtuber",
+    "room_id": 1764826587,
+    "face": "/bfs/face/e354d4d66b546e251152abc89e31dfed5bf113c0.jpg",
     "group_name": ""
   },
   "3707046025234552": {
