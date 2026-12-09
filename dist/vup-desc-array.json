@@ -18954,6 +18954,15 @@
     "group_name": "ProjectViberglow"
   },
   {
+    "uid": 20689782,
+    "name": "乌维哈斯_Uvhas",
+    "type": "vtuber",
+    "room": 2608455,
+    "face": "/bfs/face/951e12540afd3d08131a4dec09e17a18fec91ba7.jpg",
+    "sign": "晚上9点随机掉落~馄饨人欺神人主包~偶尔抽风总之很可爱~",
+    "group_name": ""
+  },
+  {
     "uid": 20699734,
     "name": "砂糖猪猪睡不醒",
     "type": "vtuber",
@@ -24027,6 +24036,15 @@
     "room": 1817718,
     "face": "/bfs/face/50b8d6ed75d66452b4fd4e40c6c7206d87c9fd7b.jpg",
     "sign": "一个普通的会唱歌原神玩家 ",
+    "group_name": ""
+  },
+  {
+    "uid": 51414363,
+    "name": "千糖Chitou",
+    "type": "vtuber",
+    "room": 32555556,
+    "face": "/bfs/face/84b7b9bab07e9f6fc37bd5ede424804cd844083b.jpg",
+    "sign": "做你自己就好ˆ – ·̫ ก⸝⸝ˆ◞　\n个人势",
     "group_name": ""
   },
   {
@@ -83619,6 +83637,15 @@
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   {
+    "uid": 3546948806117838,
+    "name": "绯世璃hiyori",
+    "type": "vtuber",
+    "room": 1829185906,
+    "face": "/bfs/face/39d78b89973408b00e0e6b0112f61ae44aec1e2a.jpg",
+    "sign": "",
+    "group_name": ""
+  },
+  {
     "uid": 3546948980181286,
     "name": "-Emana-",
     "type": "vtuber",
@@ -84654,6 +84681,15 @@
     "group_name": ""
   },
   {
+    "uid": 3706938382617370,
+    "name": "汐音owo",
+    "type": "vtuber",
+    "room": 1726395633,
+    "face": "/bfs/face/1ca40aaa8bd935f9d812c292af00ce0945b79af3.jpg",
+    "sign": "【圣魔社Seima·光域计划】所属，一只从深海而来探索人类的未知生物。",
+    "group_name": ""
+  },
+  {
     "uid": 3706940037270294,
     "name": "昼彩Hiru",
     "type": "vtuber",
@@ -85176,6 +85212,15 @@
     "group_name": ""
   },
   {
+    "uid": 3707024646867589,
+    "name": "咪呦mioo",
+    "type": "vtuber",
+    "room": 1811336071,
+    "face": "/bfs/face/8739a6482e9abbb26238d04a7a951782814e92f5.jpg",
+    "sign": "小咪存在的意义就是为你带来温暖与幸福呀~\n₊⁺ ꒰১ 杂谈陪伴势超可爱天使小水母猫 ໒꒱ ⁺₊\n✨降临时间:晚19-23，期待我们的相遇~✨",
+    "group_name": ""
+  },
+  {
     "uid": 3707024988703619,
     "name": "猫屋敷结衣Yui",
     "type": "vtuber",
@@ -85460,7 +85505,7 @@
     "type": "vtuber",
     "room": 1936494201,
     "face": "/bfs/face/2b1d8ffe5eef4a79c094ffd63fe9bd2fcb9a0831.jpg",
-    "sign": "「幻想社进行曲」弥在大家的陪伴下成长！＜:3=  ",
+    "sign": "弥在大家的陪伴下成长！＜:3=  「幻想社Fugue」",
     "group_name": "幻想社Symphony"
   },
   {

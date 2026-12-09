@@ -14741,6 +14741,13 @@
     "face": "/bfs/face/46848f89a2008ae7e6ae18ebab077916a0b7f170.jpg",
     "group_name": "ProjectViberglow"
   },
+  "20689782": {
+    "name": "乌维哈斯_Uvhas",
+    "type": "vtuber",
+    "room_id": 2608455,
+    "face": "/bfs/face/951e12540afd3d08131a4dec09e17a18fec91ba7.jpg",
+    "group_name": ""
+  },
   "20699734": {
     "name": "砂糖猪猪睡不醒",
     "type": "vtuber",
@@ -18687,6 +18694,13 @@
     "type": "vtuber",
     "room_id": 1817718,
     "face": "/bfs/face/50b8d6ed75d66452b4fd4e40c6c7206d87c9fd7b.jpg",
+    "group_name": ""
+  },
+  "51414363": {
+    "name": "千糖Chitou",
+    "type": "vtuber",
+    "room_id": 32555556,
+    "face": "/bfs/face/84b7b9bab07e9f6fc37bd5ede424804cd844083b.jpg",
     "group_name": ""
   },
   "51457065": {
@@ -65036,6 +65050,13 @@
     "face": "/bfs/face/6b6c168eb996703fc3d1e8f34a89b3f3d89889a3.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
+  "3546948806117838": {
+    "name": "绯世璃hiyori",
+    "type": "vtuber",
+    "room_id": 1829185906,
+    "face": "/bfs/face/39d78b89973408b00e0e6b0112f61ae44aec1e2a.jpg",
+    "group_name": ""
+  },
   "3546948980181286": {
     "name": "-Emana-",
     "type": "vtuber",
@@ -65841,6 +65862,13 @@
     "face": "/bfs/face/bce45cb0698b18b54477e8463dadaaecad151d7b.jpg",
     "group_name": ""
   },
+  "3706938382617370": {
+    "name": "汐音owo",
+    "type": "vtuber",
+    "room_id": 1726395633,
+    "face": "/bfs/face/1ca40aaa8bd935f9d812c292af00ce0945b79af3.jpg",
+    "group_name": ""
+  },
   "3706940037270294": {
     "name": "昼彩Hiru",
     "type": "vtuber",
@@ -66245,6 +66273,13 @@
     "type": "vtuber",
     "room_id": 1949301784,
     "face": "/bfs/face/373754ca850e4362c3bb84c2707b8bcc597a27c5.jpg",
+    "group_name": ""
+  },
+  "3707024646867589": {
+    "name": "咪呦mioo",
+    "type": "vtuber",
+    "room_id": 1811336071,
+    "face": "/bfs/face/8739a6482e9abbb26238d04a7a951782814e92f5.jpg",
     "group_name": ""
   },
   "3707024988703619": {
