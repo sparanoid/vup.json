@@ -5845,13 +5845,6 @@
     "group_name": ""
   },
   {
-    "uid": 2930726,
-    "name": "鸢尾Channel",
-    "type": "vtuber",
-    "room": 8788424,
-    "group_name": "V_G研究所"
-  },
-  {
     "uid": 2930964,
     "name": "星野詩織official",
     "type": "vtuber",
@@ -8120,13 +8113,6 @@
     "group_name": ""
   },
   {
-    "uid": 5366583,
-    "name": "狐牌拌饭",
-    "type": "vtuber",
-    "room": 3569888,
-    "group_name": "V_G研究所"
-  },
-  {
     "uid": 5393924,
     "name": "猫沢玉",
     "type": "vtuber",
@@ -10297,13 +10283,6 @@
     "group_name": ""
   },
   {
-    "uid": 8750978,
-    "name": "水母水母吃货子",
-    "type": "vtuber",
-    "room": 442683,
-    "group_name": ""
-  },
-  {
     "uid": 8756923,
     "name": "Vanilla-云呢拿",
     "type": "vtuber",
@@ -10575,13 +10554,6 @@
     "type": "vtuber",
     "room": 1653312,
     "group_name": "ProjectViberglow"
-  },
-  {
-    "uid": 9254842,
-    "name": "梁间鸢",
-    "type": "vtuber",
-    "room": 2296153,
-    "group_name": "NIJISANJI"
   },
   {
     "uid": 9264492,
@@ -13706,13 +13678,6 @@
     "group_name": ""
   },
   {
-    "uid": 16957103,
-    "name": "安曦Anxi",
-    "type": "vtuber",
-    "room": 8389046,
-    "group_name": "极光社"
-  },
-  {
     "uid": 16957827,
     "name": "非常生气炸鸡块",
     "type": "vtuber",
@@ -13990,13 +13955,6 @@
     "name": "菩提仔Puti",
     "type": "vtuber",
     "room": 1905338,
-    "group_name": ""
-  },
-  {
-    "uid": 17816003,
-    "name": "芽悠yuyu",
-    "type": "vtuber",
-    "room": 22289943,
     "group_name": ""
   },
   {
@@ -14621,13 +14579,6 @@
     "type": "vtuber",
     "room": 12555833,
     "group_name": "V_G研究所"
-  },
-  {
-    "uid": 20436303,
-    "name": "帕帕帕秋莉-",
-    "type": "vtuber",
-    "room": 8024713,
-    "group_name": ""
   },
   {
     "uid": 20462313,
@@ -15587,13 +15538,6 @@
     "type": "vtuber",
     "room": 3370413,
     "group_name": ""
-  },
-  {
-    "uid": 23719713,
-    "name": "澜椛",
-    "type": "vtuber",
-    "room": 9030105,
-    "group_name": "ProjectViberglow"
   },
   {
     "uid": 23760783,
@@ -18186,13 +18130,6 @@
     "group_name": ""
   },
   {
-    "uid": 43187957,
-    "name": "小染染姑娘",
-    "type": "vtuber",
-    "room": 4287597,
-    "group_name": ""
-  },
-  {
     "uid": 43272050,
     "name": "穆小泠Official",
     "type": "vtuber",
@@ -20598,13 +20535,6 @@
     "name": "LUNA_月老板",
     "type": "vtuber",
     "room": 23981982,
-    "group_name": ""
-  },
-  {
-    "uid": 111277714,
-    "name": "Crystal_Nei",
-    "type": "vtuber",
-    "room": 22664557,
     "group_name": ""
   },
   {
@@ -27559,13 +27489,6 @@
     "group_name": "Avis"
   },
   {
-    "uid": 409524232,
-    "name": "充香鼠脆小饼干",
-    "type": "vtuber",
-    "room": 23797878,
-    "group_name": ""
-  },
-  {
     "uid": 409548351,
     "name": "哈莉卢卡斯-HL-Vtuber",
     "type": "vtuber",
@@ -30730,13 +30653,6 @@
     "group_name": "极光社"
   },
   {
-    "uid": 480291322,
-    "name": "惊笑人间",
-    "type": "vtuber",
-    "room": 23836281,
-    "group_name": ""
-  },
-  {
     "uid": 480420159,
     "name": "皮皮梦_official",
     "type": "vtuber",
@@ -32396,13 +32312,6 @@
     "group_name": ""
   },
   {
-    "uid": 507547688,
-    "name": "Kale2777",
-    "type": "vtuber",
-    "room": 21863446,
-    "group_name": ""
-  },
-  {
     "uid": 507642729,
     "name": "黎柚Riyu",
     "type": "vtuber",
@@ -32683,13 +32592,6 @@
     "group_name": ""
   },
   {
-    "uid": 514674253,
-    "name": "ぷうぇり",
-    "type": "vtuber",
-    "room": 27268326,
-    "group_name": ""
-  },
-  {
     "uid": 514726274,
     "name": "喵年nyanon_Channel",
     "type": "vtuber",
@@ -32933,13 +32835,6 @@
     "type": "vtuber",
     "room": 22450023,
     "group_name": ""
-  },
-  {
-    "uid": 519946779,
-    "name": "笹花アリス",
-    "type": "vtuber",
-    "room": 0,
-    "group_name": "Antinomy13"
   },
   {
     "uid": 520272268,
@@ -34571,13 +34466,6 @@
     "type": "vtuber",
     "room": 22993397,
     "group_name": "GEMS_COMPANY官方"
-  },
-  {
-    "uid": 604142033,
-    "name": "专d傻v1号",
-    "type": "vtuber",
-    "room": 30156869,
-    "group_name": ""
   },
   {
     "uid": 604197572,
@@ -40278,13 +40166,6 @@
     "group_name": "hOuOu_Project"
   },
   {
-    "uid": 1267463286,
-    "name": "bili_1267463286",
-    "type": "vtuber",
-    "room": 23178720,
-    "group_name": ""
-  },
-  {
     "uid": 1268663038,
     "name": "kk阿珂-AKO",
     "type": "vtuber",
@@ -42826,13 +42707,6 @@
     "group_name": ""
   },
   {
-    "uid": 1512180333,
-    "name": "莓酱不吃草莓包",
-    "type": "vtuber",
-    "room": 22631364,
-    "group_name": ""
-  },
-  {
     "uid": 1512246445,
     "name": "四时小路Komichi",
     "type": "vtuber",
@@ -45050,13 +44924,6 @@
     "type": "vtuber",
     "room": 22605572,
     "group_name": "MZ次元"
-  },
-  {
-    "uid": 1733970192,
-    "name": "提菈咪苏",
-    "type": "vtuber",
-    "room": 24910479,
-    "group_name": ""
   },
   {
     "uid": 1734590731,
@@ -53487,13 +53354,6 @@
     "group_name": ""
   },
   {
-    "uid": 3493257797438096,
-    "name": "酸奶夹心酥",
-    "type": "vtuber",
-    "room": 31689480,
-    "group_name": ""
-  },
-  {
     "uid": 3493257849866860,
     "name": "鱿璃_yoli",
     "type": "vtuber",
@@ -54786,13 +54646,6 @@
     "name": "霖霖院长",
     "type": "vtuber",
     "room": 27553675,
-    "group_name": ""
-  },
-  {
-    "uid": 3493277185608112,
-    "name": "恋丧病",
-    "type": "vtuber",
-    "room": 27894159,
     "group_name": ""
   },
   {
@@ -58177,13 +58030,6 @@
     "group_name": ""
   },
   {
-    "uid": 3494378660170224,
-    "name": "南夏の月",
-    "type": "vtuber",
-    "room": 30410244,
-    "group_name": ""
-  },
-  {
     "uid": 3494378920216909,
     "name": "雷娅Reyher",
     "type": "vtuber",
@@ -58937,13 +58783,6 @@
     "name": "幽米Nana在睡觉",
     "type": "vtuber",
     "room": 30615339,
-    "group_name": ""
-  },
-  {
-    "uid": 3537121681869253,
-    "name": "此鼠休眠中",
-    "type": "vtuber",
-    "room": 30753164,
     "group_name": ""
   },
   {
@@ -64572,13 +64411,6 @@
     "name": "茵陈Pari",
     "type": "vtuber",
     "room": 1791261589,
-    "group_name": ""
-  },
-  {
-    "uid": 3546905170676332,
-    "name": "奈莎Nyssa",
-    "type": "vtuber",
-    "room": 1949981754,
     "group_name": ""
   },
   {
