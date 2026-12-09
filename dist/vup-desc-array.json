@@ -15948,6 +15948,15 @@
     "group_name": ""
   },
   {
+    "uid": 13072806,
+    "name": "Fimer非墨",
+    "type": "vtuber",
+    "room": 32303874,
+    "face": "/bfs/face/e5f760e888ebd8172c522467901e2e6b65592938.jpg",
+    "sign": "时间会验证一切 每晚20:00自动上线 前两小时连唱",
+    "group_name": ""
+  },
+  {
     "uid": 13089665,
     "name": "橙子miu",
     "type": "vtuber",
@@ -32821,15 +32830,6 @@
     "face": "/bfs/face/8f5ead103217d33230f0689ce5618991fefa6c89.jpg",
     "sign": "普通DD，啥都看",
     "group_name": "UpAllLight"
-  },
-  {
-    "uid": 375808112,
-    "name": "默默的试用",
-    "type": "vtuber",
-    "room": 23287807,
-    "face": "/bfs/face/c46fe783ac7a5291dac4773744b3d35d7cebd77f.jpg",
-    "sign": "用户已注销",
-    "group_name": ""
   },
   {
     "uid": 376831143,
@@ -64728,6 +64728,15 @@
     "group_name": ""
   },
   {
+    "uid": 3493080420321791,
+    "name": "白甜er",
+    "type": "vtuber",
+    "room": 1814370538,
+    "face": "/bfs/face/09c9aa4e82715d555162c3efb55de4d9fe2cc286.jpg",
+    "sign": "全职歌势营业时间晚22:00~2:00周日休 白天随机掉落\n企鹅通知群：326122704",
+    "group_name": ""
+  },
+  {
     "uid": 3493080636328319,
     "name": "喵酱nya",
     "type": "vtuber",
@@ -65418,6 +65427,15 @@
     "room": 27070003,
     "face": "/bfs/face/679dc4fe938c118e146642e6abb4885f1c15e4c9.jpg",
     "sign": "不是v的kiger不是好cv！",
+    "group_name": ""
+  },
+  {
+    "uid": 3493093074537052,
+    "name": "伊洛温lowyn",
+    "type": "vtuber",
+    "room": 1919954076,
+    "face": "/bfs/face/ba428594e705b4d4c092b6315f157d8ec9543cc3.jpg",
+    "sign": "用最认真的歌声，靠近你的心脏。直播时间：14:00 22:30",
     "group_name": ""
   },
   {
@@ -74763,6 +74781,15 @@
     "group_name": ""
   },
   {
+    "uid": 3494381134809918,
+    "name": "不知名温-",
+    "type": "vtuber",
+    "room": 30370968,
+    "face": "/bfs/face/2a54cd4f35091827e6bf26ac5843ac7250c424fc.jpg",
+    "sign": "慢慢努力总会到达^ω^  睡不着的夜晚我在～\n私皮全职歌杂\ninfp\n直播时间：23:30-6:00",
+    "group_name": ""
+  },
+  {
     "uid": 3537104510388570,
     "name": "折只茉莉庭院听雨",
     "type": "vtuber",
@@ -82071,6 +82098,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546866973150003,
+    "name": "尤鲤-咕咕老婆宠冠",
+    "type": "vtuber",
+    "room": 1840996230,
+    "face": "/bfs/face/744393c54feb30f301eed29e569fc8963adc2c37.jpg",
+    "sign": "0-6掉落\n下午16.00左右随机掉落喵\n那些打不死我的一直在打我",
+    "group_name": ""
+  },
+  {
     "uid": 3546868044794663,
     "name": "佳逸Dae",
     "type": "vtuber",
@@ -83412,6 +83448,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546945754761334,
+    "name": "敏敏柒",
+    "type": "vtuber",
+    "room": 1706661373,
+    "face": "/bfs/face/cb74082e8a2a30e9efb6b52b9e407e4ca6407564.jpg",
+    "sign": "一只会唱歌的小仓鼠~\n每晚8:00-10:00 凌晨12:00-3:00准时开播~\n想进群的小宝在企鹅：1014363259 ",
+    "group_name": ""
+  },
+  {
     "uid": 3546946803337417,
     "name": "玥天赐缘",
     "type": "vtuber",
@@ -84600,6 +84645,15 @@
     "group_name": ""
   },
   {
+    "uid": 3706955126278251,
+    "name": "月栖Tsuki_",
+    "type": "vtuber",
+    "room": 1987066261,
+    "face": "/bfs/face/a5c9929057e1496f84d0e68776d9054fc2b3b67a.jpg",
+    "sign": "直播时间：15:00-18:00 20:30-23:30 被爱是偶然 失去是必然",
+    "group_name": ""
+  },
+  {
     "uid": 3706955984013503,
     "name": "芙蕾露雅_Fleurua",
     "type": "vtuber",
@@ -84678,6 +84732,15 @@
     "room": 1832040372,
     "face": "/bfs/face/cbda085d9be186ee03fc93d2501c1b75b08035dc.jpg",
     "sign": "日本人新人VTuber！猫羽おかゆ（Nekoha Okayu）\n是一只爱唱歌的软软猫猫～\n请多多关照呀",
+    "group_name": ""
+  },
+  {
+    "uid": 3706970047514816,
+    "name": "許知漫Singer",
+    "type": "vtuber",
+    "room": 1805923677,
+    "face": "/bfs/face/9f33683f236ba3ac64f73faf5041ad1b38a3168e.jpg",
+    "sign": "許知漫｜漫漫喜欢你\n好好生活|好好唱歌\n直播时间：00:00-06:00",
     "group_name": ""
   },
   {

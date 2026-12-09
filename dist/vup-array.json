@@ -14176,6 +14176,14 @@
     "group_name": ""
   },
   {
+    "uid": 13072806,
+    "name": "Fimer非墨",
+    "type": "vtuber",
+    "room": 32303874,
+    "face": "/bfs/face/e5f760e888ebd8172c522467901e2e6b65592938.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 13089665,
     "name": "橙子miu",
     "type": "vtuber",
@@ -29174,14 +29182,6 @@
     "room": 21834077,
     "face": "/bfs/face/8f5ead103217d33230f0689ce5618991fefa6c89.jpg",
     "group_name": "UpAllLight"
-  },
-  {
-    "uid": 375808112,
-    "name": "默默的试用",
-    "type": "vtuber",
-    "room": 23287807,
-    "face": "/bfs/face/c46fe783ac7a5291dac4773744b3d35d7cebd77f.jpg",
-    "group_name": ""
   },
   {
     "uid": 376831143,
@@ -57536,6 +57536,14 @@
     "group_name": ""
   },
   {
+    "uid": 3493080420321791,
+    "name": "白甜er",
+    "type": "vtuber",
+    "room": 1814370538,
+    "face": "/bfs/face/09c9aa4e82715d555162c3efb55de4d9fe2cc286.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3493080636328319,
     "name": "喵酱nya",
     "type": "vtuber",
@@ -58149,6 +58157,14 @@
     "type": "vtuber",
     "room": 27070003,
     "face": "/bfs/face/679dc4fe938c118e146642e6abb4885f1c15e4c9.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3493093074537052,
+    "name": "伊洛温lowyn",
+    "type": "vtuber",
+    "room": 1919954076,
+    "face": "/bfs/face/ba428594e705b4d4c092b6315f157d8ec9543cc3.jpg",
     "group_name": ""
   },
   {
@@ -66456,6 +66472,14 @@
     "group_name": ""
   },
   {
+    "uid": 3494381134809918,
+    "name": "不知名温-",
+    "type": "vtuber",
+    "room": 30370968,
+    "face": "/bfs/face/2a54cd4f35091827e6bf26ac5843ac7250c424fc.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3537104510388570,
     "name": "折只茉莉庭院听雨",
     "type": "vtuber",
@@ -72952,6 +72976,14 @@
     "group_name": ""
   },
   {
+    "uid": 3546866973150003,
+    "name": "尤鲤-咕咕老婆宠冠",
+    "type": "vtuber",
+    "room": 1840996230,
+    "face": "/bfs/face/744393c54feb30f301eed29e569fc8963adc2c37.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3546868044794663,
     "name": "佳逸Dae",
     "type": "vtuber",
@@ -74144,6 +74176,14 @@
     "group_name": ""
   },
   {
+    "uid": 3546945754761334,
+    "name": "敏敏柒",
+    "type": "vtuber",
+    "room": 1706661373,
+    "face": "/bfs/face/cb74082e8a2a30e9efb6b52b9e407e4ca6407564.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3546946803337417,
     "name": "玥天赐缘",
     "type": "vtuber",
@@ -75200,6 +75240,14 @@
     "group_name": ""
   },
   {
+    "uid": 3706955126278251,
+    "name": "月栖Tsuki_",
+    "type": "vtuber",
+    "room": 1987066261,
+    "face": "/bfs/face/a5c9929057e1496f84d0e68776d9054fc2b3b67a.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3706955984013503,
     "name": "芙蕾露雅_Fleurua",
     "type": "vtuber",
@@ -75269,6 +75317,14 @@
     "type": "vtuber",
     "room": 1832040372,
     "face": "/bfs/face/cbda085d9be186ee03fc93d2501c1b75b08035dc.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3706970047514816,
+    "name": "許知漫Singer",
+    "type": "vtuber",
+    "room": 1805923677,
+    "face": "/bfs/face/9f33683f236ba3ac64f73faf5041ad1b38a3168e.jpg",
     "group_name": ""
   },
   {
