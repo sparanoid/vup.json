@@ -38254,6 +38254,13 @@
     "face": "/bfs/face/fec6bfe3c873008705b62b84d10a01dd85926824.jpg",
     "group_name": ""
   },
+  "1069023479": {
+    "name": "安提可Antique",
+    "type": "vtuber",
+    "room": 30520292,
+    "face": "/bfs/face/83f96c640aef4653a822f2be03072936551628f2.jpg",
+    "group_name": "MiosLive"
+  },
   "1069108539": {
     "name": "小鸟游杏子Official",
     "type": "vtuber",
@@ -66343,6 +66350,13 @@
     "type": "vtuber",
     "room": 1700300962,
     "face": "/bfs/face/0c995503e62b7fa817448ffa6affa9381ec7351c.jpg",
+    "group_name": ""
+  },
+  "3707038215441349": {
+    "name": "咩有办法啦",
+    "type": "vtuber",
+    "room": 1753109141,
+    "face": "/bfs/face/30190d0afe79f6a93772f33c9a59ea2a9e302ce2.jpg",
     "group_name": ""
   },
   "3707038819421130": {
