@@ -47319,6 +47319,13 @@
     "face": "/bfs/face/43926e9deed2151be8f9a8d75b479dc3ae5510ea.jpg",
     "group_name": ""
   },
+  "1951634061": {
+    "name": "二蛋Neko",
+    "type": "vtuber",
+    "room": 32076730,
+    "face": "/bfs/face/e4ebe43b6c24a7b09428b0d5d49ace43fa274585.jpg",
+    "group_name": "幻想社Symphony"
+  },
   "1951760606": {
     "name": "ツナ_Tsuna",
     "type": "vtuber",
@@ -61942,6 +61949,13 @@
     "face": "/bfs/face/913c9b9d2bf8f0e36857f1a476a1026ca29e7726.jpg",
     "group_name": "卟啵电竞"
   },
+  "3546696210451419": {
+    "name": "朔月千秋Chiaki",
+    "type": "vtuber",
+    "room": 1748422706,
+    "face": "/bfs/face/c8c32cc6f9f256e9ae4112cc2415718c986a4bb7.jpg",
+    "group_name": "纸片人计划"
+  },
   "3546696388708380": {
     "name": "晚风甜酒_",
     "type": "vtuber",
@@ -62885,7 +62899,7 @@
     "type": "vtuber",
     "room": 1904410352,
     "face": "/bfs/face/5f4a4d6889c02ed94aabab2607eb04fcf23d1eef.jpg",
-    "group_name": ""
+    "group_name": "边迹社"
   },
   "3546775765912341": {
     "name": "坷埋埋",
