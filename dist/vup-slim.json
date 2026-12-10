@@ -6317,12 +6317,6 @@
     "room": 544868,
     "group_name": ""
   },
-  "4376323": {
-    "name": "Hitomiiiouo",
-    "type": "vtuber",
-    "room": 12706830,
-    "group_name": ""
-  },
   "4377139": {
     "name": "牧野_Nagare",
     "type": "vtuber",
@@ -17591,6 +17585,12 @@
     "room": 7928828,
     "group_name": ""
   },
+  "109825259": {
+    "name": "结城绯Yuuki",
+    "type": "vtuber",
+    "room": 1935935352,
+    "group_name": "月盈街"
+  },
   "110534132": {
     "name": "天使01_Nekoya",
     "type": "vtuber",
@@ -18982,6 +18982,12 @@
     "type": "vtuber",
     "room": 1969772390,
     "group_name": ""
+  },
+  "230155437": {
+    "name": "玥露Yoru",
+    "type": "vtuber",
+    "room": 13828602,
+    "group_name": "月盈街"
   },
   "230487728": {
     "name": "嚼着软糖想昵称",
@@ -23004,7 +23010,7 @@
     "group_name": ""
   },
   "399165277": {
-    "name": "安樱_Anzaki",
+    "name": "安樱さま",
     "type": "vtuber",
     "room": 26934352,
     "group_name": ""
@@ -48120,7 +48126,7 @@
     "group_name": ""
   },
   "3493299195218704": {
-    "name": "要乌有雨",
+    "name": "乌有雨雅",
     "type": "vtuber",
     "room": 27862907,
     "group_name": ""
@@ -54227,6 +54233,12 @@
     "room": 1901386430,
     "group_name": ""
   },
+  "3546821511089011": {
+    "name": "月盈街",
+    "type": "group",
+    "room": 1965479974,
+    "group_name": ""
+  },
   "3546823327222480": {
     "name": "糯轻音Crystal",
     "type": "vtuber",
@@ -56243,6 +56255,12 @@
     "room": 1817652881,
     "group_name": ""
   },
+  "3691000507665298": {
+    "name": "昔露Hiru",
+    "type": "vtuber",
+    "room": 1714606572,
+    "group_name": "月盈街"
+  },
   "3691002005031184": {
     "name": "喵神玥",
     "type": "vtuber",
@@ -56352,7 +56370,7 @@
     "group_name": ""
   },
   "3706938292439307": {
-    "name": "姒幼幼-12月9日生日回",
+    "name": "姒幼幼",
     "type": "vtuber",
     "room": 1726390199,
     "group_name": ""
@@ -56573,6 +56591,12 @@
     "room": 1741087170,
     "group_name": "幻想社Symphony"
   },
+  "3706992008890447": {
+    "name": "绫月千音",
+    "type": "vtuber",
+    "room": 1700654123,
+    "group_name": "月盈街"
+  },
   "3706993445439670": {
     "name": "一杪不是秒",
     "type": "vtuber",
@@ -56746,6 +56770,12 @@
     "type": "vtuber",
     "room": 1747546334,
     "group_name": ""
+  },
+  "3707027096340697": {
+    "name": "白眠Shiro",
+    "type": "vtuber",
+    "room": 1876318392,
+    "group_name": "月盈街"
   },
   "3707029101218233": {
     "name": "寂星-Official-",

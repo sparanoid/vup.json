@@ -8423,14 +8423,6 @@
     "sign": "PopCorner社团所属Vup优纪光hikari。督促用QQ群：960528656欢迎任何形式的联动，具体请b站私信。",
     "group_name": ""
   },
-  "4376323": {
-    "name": "Hitomiiiouo",
-    "type": "vtuber",
-    "room": 12706830,
-    "face": "/bfs/face/6cc9fd3455cfbce28e22a4d4d0aa1c4ce962846f.webp",
-    "sign": "",
-    "group_name": ""
-  },
   "4377139": {
     "name": "牧野_Nagare",
     "type": "vtuber",
@@ -23455,6 +23447,14 @@
     "sign": "我对这个世界恨之入骨，却又对这微不足道温柔仍存有留恋。",
     "group_name": ""
   },
+  "109825259": {
+    "name": "结城绯Yuuki",
+    "type": "vtuber",
+    "room": 1935935352,
+    "face": "/bfs/face/352d8fcff89f1a154e418aee054f778471e44fee.jpg",
+    "sign": "能为大家带来快乐的黑猫小天使喵\n粉丝群是806544561",
+    "group_name": "月盈街"
+  },
   "110534132": {
     "name": "天使01_Nekoya",
     "type": "vtuber",
@@ -25310,6 +25310,14 @@
     "face": "/bfs/face/a9429eee8b11d0b4ab2c5dde3e9f12c11d7a96fd.jpg",
     "sign": "想把我唱给你听～\n⏰播播时间：21∶00--24∶00（因为最近家里有事暂时先只播三小时，后续会恢复正常～）\n疲惫的时候就来听听歌吧～",
     "group_name": ""
+  },
+  "230155437": {
+    "name": "玥露Yoru",
+    "type": "vtuber",
+    "room": 13828602,
+    "face": "/bfs/face/f909675ea521f403224083c058b4de52b525daef.jpg",
+    "sign": "我姐常说，早起的虫子被鸟吃。所以她老迟到。 ✟「月盈街」所属觅血饮品店短✟\n蛾子窝：1074892939",
+    "group_name": "月盈街"
   },
   "230487728": {
     "name": "嚼着软糖想昵称",
@@ -30672,10 +30680,10 @@
     "group_name": ""
   },
   "399165277": {
-    "name": "安樱_Anzaki",
+    "name": "安樱さま",
     "type": "vtuber",
     "room": 26934352,
-    "face": "/bfs/face/4b192ec928c65e513bab14aa899b76a89d9727f5.jpg",
+    "face": "/bfs/face/244fcbc1b2f6e6573f1a8424dddf8c847d8e2760.jpg",
     "sign": "百变小樱期待和你的每一次相遇！",
     "group_name": ""
   },
@@ -63731,7 +63739,7 @@
     "name": "小鱼好困zZ",
     "type": "vtuber",
     "room": 27947103,
-    "face": "/bfs/face/99e1fc33cea7744054e2802081cd427866c20c70.jpg",
+    "face": "/bfs/face/b5c2888229239a18a5ec751e5184e2025c77bf5c.jpg",
     "sign": "好运附体՞˶•⩊•˶՞ಣ",
     "group_name": ""
   },
@@ -64160,7 +64168,7 @@
     "group_name": ""
   },
   "3493299195218704": {
-    "name": "要乌有雨",
+    "name": "乌有雨雅",
     "type": "vtuber",
     "room": 27862907,
     "face": "/bfs/face/1716df72ae1caaac64c85445738647b7bf3ca23b.jpg",
@@ -72303,6 +72311,14 @@
     "sign": "一只爱唱歌滴猫 喵~\n音乐给的情绪慢慢品才懂 每一首歌都需要一个特别的你\n",
     "group_name": ""
   },
+  "3546821511089011": {
+    "name": "月盈街",
+    "type": "group",
+    "room": 1965479974,
+    "face": "/bfs/face/5eebc46ab369e3c3405ddf7c93ca39172f4d1bd2.jpg",
+    "sign": "官网制作中(www.yueyingjie.com)，交流群：252421089 投诉/合作：YueYingJieGuanfang",
+    "group_name": ""
+  },
   "3546823327222480": {
     "name": "糯轻音Crystal",
     "type": "vtuber",
@@ -74991,6 +75007,14 @@
     "sign": "相信绮迹的人，本身就和奇迹一样了不起啊。给我高高的飞起来啊，绮夜！直播通知群：1102782981，基本每天中午直播~",
     "group_name": ""
   },
+  "3691000507665298": {
+    "name": "昔露Hiru",
+    "type": "vtuber",
+    "room": 1714606572,
+    "face": "/bfs/face/7b17e6049a61b08a359a7150d6215497233f6c33.jpg",
+    "sign": "可以麻烦你找玥露来顶班吗？好困...\n✟「月盈街」 觅血饮品店店长✟\n蛾子窝:1074892939",
+    "group_name": "月盈街"
+  },
   "3691002005031184": {
     "name": "喵神玥",
     "type": "vtuber",
@@ -75136,7 +75160,7 @@
     "group_name": ""
   },
   "3706938292439307": {
-    "name": "姒幼幼-12月9日生日回",
+    "name": "姒幼幼",
     "type": "vtuber",
     "room": 1726390199,
     "face": "/bfs/face/bce45cb0698b18b54477e8463dadaaecad151d7b.jpg",
@@ -75431,6 +75455,14 @@
     "sign": "直播时间：每日20:00-23:00 私皮钞能力个人势，每一个点进来的人都会受到绮罗的祝福哦₊⁺꒰ঌ˶ᵒ ᵕ ˂˶໒꒱⁺₊",
     "group_name": "幻想社Symphony"
   },
+  "3706992008890447": {
+    "name": "绫月千音",
+    "type": "vtuber",
+    "room": 1700654123,
+    "face": "/bfs/face/e3067700d5837b4365d7cff0bd4735d2e0faf266.jpg",
+    "sign": "「月盈街」所属千音神社巫女兼..什么都兼！✨努力打工赎回神社中，许愿池:1050274285",
+    "group_name": "月盈街"
+  },
   "3706993445439670": {
     "name": "一杪不是秒",
     "type": "vtuber",
@@ -75662,6 +75694,14 @@
     "face": "/bfs/face/b097f513bf1c450b425ab186e55ea7125de11953.jpg",
     "sign": "来自日本的VUP｜中文学习中\n以日语直播为主，喜欢美少女游戏、唱歌和杂谈。\n立绘及相关插画禁止投喂AI。",
     "group_name": ""
+  },
+  "3707027096340697": {
+    "name": "白眠Shiro",
+    "type": "vtuber",
+    "room": 1876318392,
+    "face": "/bfs/face/5b7e0411d6731e6b74fa57d35d691be82179bd37.jpg",
+    "sign": "喜欢着喜欢我的你！\n爱打游戏爱唱歌喵！！\n「月盈街」所属喵眠网吧 店长",
+    "group_name": "月盈街"
   },
   "3707029101218233": {
     "name": "寂星-Official-",

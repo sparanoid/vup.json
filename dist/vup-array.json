@@ -8424,14 +8424,6 @@
     "group_name": ""
   },
   {
-    "uid": 4376323,
-    "name": "Hitomiiiouo",
-    "type": "vtuber",
-    "room": 12706830,
-    "face": "/bfs/face/6cc9fd3455cfbce28e22a4d4d0aa1c4ce962846f.webp",
-    "group_name": ""
-  },
-  {
     "uid": 4377139,
     "name": "牧野_Nagare",
     "type": "vtuber",
@@ -23456,6 +23448,14 @@
     "group_name": ""
   },
   {
+    "uid": 109825259,
+    "name": "结城绯Yuuki",
+    "type": "vtuber",
+    "room": 1935935352,
+    "face": "/bfs/face/352d8fcff89f1a154e418aee054f778471e44fee.jpg",
+    "group_name": "月盈街"
+  },
+  {
     "uid": 110534132,
     "name": "天使01_Nekoya",
     "type": "vtuber",
@@ -25310,6 +25310,14 @@
     "room": 1969772390,
     "face": "/bfs/face/a9429eee8b11d0b4ab2c5dde3e9f12c11d7a96fd.jpg",
     "group_name": ""
+  },
+  {
+    "uid": 230155437,
+    "name": "玥露Yoru",
+    "type": "vtuber",
+    "room": 13828602,
+    "face": "/bfs/face/f909675ea521f403224083c058b4de52b525daef.jpg",
+    "group_name": "月盈街"
   },
   {
     "uid": 230487728,
@@ -30673,10 +30681,10 @@
   },
   {
     "uid": 399165277,
-    "name": "安樱_Anzaki",
+    "name": "安樱さま",
     "type": "vtuber",
     "room": 26934352,
-    "face": "/bfs/face/4b192ec928c65e513bab14aa899b76a89d9727f5.jpg",
+    "face": "/bfs/face/244fcbc1b2f6e6573f1a8424dddf8c847d8e2760.jpg",
     "group_name": ""
   },
   {
@@ -63732,7 +63740,7 @@
     "name": "小鱼好困zZ",
     "type": "vtuber",
     "room": 27947103,
-    "face": "/bfs/face/99e1fc33cea7744054e2802081cd427866c20c70.jpg",
+    "face": "/bfs/face/b5c2888229239a18a5ec751e5184e2025c77bf5c.jpg",
     "group_name": ""
   },
   {
@@ -64161,7 +64169,7 @@
   },
   {
     "uid": 3493299195218704,
-    "name": "要乌有雨",
+    "name": "乌有雨雅",
     "type": "vtuber",
     "room": 27862907,
     "face": "/bfs/face/1716df72ae1caaac64c85445738647b7bf3ca23b.jpg",
@@ -72304,6 +72312,14 @@
     "group_name": ""
   },
   {
+    "uid": 3546821511089011,
+    "name": "月盈街",
+    "type": "group",
+    "room": 1965479974,
+    "face": "/bfs/face/5eebc46ab369e3c3405ddf7c93ca39172f4d1bd2.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3546823327222480,
     "name": "糯轻音Crystal",
     "type": "vtuber",
@@ -74992,6 +75008,14 @@
     "group_name": ""
   },
   {
+    "uid": 3691000507665298,
+    "name": "昔露Hiru",
+    "type": "vtuber",
+    "room": 1714606572,
+    "face": "/bfs/face/7b17e6049a61b08a359a7150d6215497233f6c33.jpg",
+    "group_name": "月盈街"
+  },
+  {
     "uid": 3691002005031184,
     "name": "喵神玥",
     "type": "vtuber",
@@ -75137,7 +75161,7 @@
   },
   {
     "uid": 3706938292439307,
-    "name": "姒幼幼-12月9日生日回",
+    "name": "姒幼幼",
     "type": "vtuber",
     "room": 1726390199,
     "face": "/bfs/face/bce45cb0698b18b54477e8463dadaaecad151d7b.jpg",
@@ -75432,6 +75456,14 @@
     "group_name": "幻想社Symphony"
   },
   {
+    "uid": 3706992008890447,
+    "name": "绫月千音",
+    "type": "vtuber",
+    "room": 1700654123,
+    "face": "/bfs/face/e3067700d5837b4365d7cff0bd4735d2e0faf266.jpg",
+    "group_name": "月盈街"
+  },
+  {
     "uid": 3706993445439670,
     "name": "一杪不是秒",
     "type": "vtuber",
@@ -75662,6 +75694,14 @@
     "room": 1747546334,
     "face": "/bfs/face/b097f513bf1c450b425ab186e55ea7125de11953.jpg",
     "group_name": ""
+  },
+  {
+    "uid": 3707027096340697,
+    "name": "白眠Shiro",
+    "type": "vtuber",
+    "room": 1876318392,
+    "face": "/bfs/face/5b7e0411d6731e6b74fa57d35d691be82179bd37.jpg",
+    "group_name": "月盈街"
   },
   {
     "uid": 3707029101218233,
