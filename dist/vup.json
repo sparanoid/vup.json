@@ -62705,6 +62705,13 @@
     "face": "/bfs/face/3bcbf5b0e6f4c63889720363dff604d1c02dd388.jpg",
     "group_name": ""
   },
+  "3546757298391404": {
+    "name": "伊索蕾雅",
+    "type": "vtuber",
+    "room": 1838159285,
+    "face": "/bfs/face/7d0a50a1b4339c4593c42bf4ded7205cafced37d.jpg",
+    "group_name": ""
+  },
   "3546757543758795": {
     "name": "铃见Suzumi",
     "type": "vtuber",
@@ -63229,6 +63236,13 @@
     "room": 1738562716,
     "face": "/bfs/face/9b7ac3f6ac37c656764aeb5e17cf42b34af35c79.jpg",
     "group_name": "Hololive"
+  },
+  "3546817344047944": {
+    "name": "柚木由子茶Yoyo",
+    "type": "vtuber",
+    "room": 1735727420,
+    "face": "/bfs/face/7406042f50127bd2fc41ff77059ea837faf61a4d.jpg",
+    "group_name": ""
   },
   "3546817348242317": {
     "name": "小脑瓜最棒了",
@@ -65342,6 +65356,13 @@
     "type": "vtuber",
     "room": 1881501252,
     "face": "/bfs/face/f020c096d835ccac080a8698f518ea83a353f414.jpg",
+    "group_name": ""
+  },
+  "3632305648175387": {
+    "name": "木木芽Ember",
+    "type": "vtuber",
+    "room": 1977907993,
+    "face": "/bfs/face/ad02837c5723a34ec01104e94bc6bcc752b51cf4.jpg",
     "group_name": ""
   },
   "3632307753715852": {
