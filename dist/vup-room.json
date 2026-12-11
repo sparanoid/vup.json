@@ -19932,7 +19932,7 @@
     "name": "桃桃栀Momochi",
     "type": "vtuber",
     "room_id": 10984778,
-    "face": "/bfs/face/fbf00a27bad543571d00fbc16259bff4c9484e4d.jpg",
+    "face": "/bfs/face/fd644ff507bc0c6487e9df5134336d7d9fc3d2cb.jpg",
     "group_name": ""
   },
   "89362643": {
@@ -31073,7 +31073,7 @@
     "group_name": ""
   },
   "486399016": {
-    "name": "派露momoka",
+    "name": "派露mmoko",
     "type": "vtuber",
     "room_id": 1901382545,
     "face": "/bfs/face/510d5dbd72e378843099da24b40f0813476db715.jpg",
@@ -35217,7 +35217,7 @@
     "group_name": "雨林社"
   },
   "628564179": {
-    "name": "阿来教戏腔-唱见连",
+    "name": "鼠来堡教戏腔-唱见连",
     "type": "vtuber",
     "room_id": 1999929071,
     "face": "/bfs/face/5981fb20f456d6d9035a9c775d3017a87af36acb.jpg",
@@ -59342,7 +59342,7 @@
     "name": "小小怪only",
     "type": "vtuber",
     "room_id": 30832217,
-    "face": "/bfs/face/d956087ae752b96963a7bf73e707c3b11cfaabb2.jpg",
+    "face": "/bfs/face/1a582299ca682074df2a1f290278341ff563b3f9.jpg",
     "group_name": ""
   },
   "3546385349609580": {
@@ -63157,7 +63157,7 @@
     "name": "黎六六喵-Lollu",
     "type": "vtuber",
     "room_id": 1710489335,
-    "face": "/bfs/face/c899632891557125965491afa2a5ac6c1506a071.jpg",
+    "face": "/bfs/face/65004db06e92ff88bebe63073b1237025050c660.jpg",
     "group_name": ""
   },
   "3546796475288503": {
@@ -66210,6 +66210,13 @@
     "type": "vtuber",
     "room_id": 1931020481,
     "face": "/bfs/face/d2b60aa598d67b0e36954de102d5ffe22fe8321f.jpg",
+    "group_name": ""
+  },
+  "3707018181348192": {
+    "name": "鱼绵眠Mia",
+    "type": "vtuber",
+    "room_id": 1931028019,
+    "face": "/bfs/face/b6db68462bd3180ab5ebdcf24808c5b2c01d461b.jpg",
     "group_name": ""
   },
   "3707022178519939": {
