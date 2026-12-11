@@ -22653,6 +22653,15 @@
     "group_name": ""
   },
   {
+    "uid": 37655185,
+    "name": "落屹Louris",
+    "type": "vtuber",
+    "room": 13257373,
+    "face": "/bfs/face/7f57324063682d71f3051426e3861a6403a4137f.jpg",
+    "sign": "一只寿命极长的吸血鬼歌势配音势，隶属Pawlive下属企划【异想收容所】一期生\n欢迎来到我的城堡：810760657\n感谢你的陪伴",
+    "group_name": ""
+  },
+  {
     "uid": 37662927,
     "name": "梦宸Malex",
     "type": "vtuber",
@@ -24277,7 +24286,7 @@
     "name": "栀小朵",
     "type": "vtuber",
     "room": 23246736,
-    "face": "/bfs/face/e536b26ffc8e9d4b85c3a55594c7c60d495a8482.jpg",
+    "face": "/bfs/face/1bb6c769722d00428399ed6f802fb0e650f6730a.jpg",
     "sign": "以杂谈为主的歌势 一只栀子花园的海盗小龙猫 \n直播时间 固定晚上10-12点其他时间随机掉落～",
     "group_name": ""
   },
@@ -25846,6 +25855,15 @@
     "face": "/bfs/face/c1e145b96527984a12341696c809170c97feeeba.jpg",
     "sign": "本人です！只是来玩，并不会在这个账号发布视频哦w",
     "group_name": "エイレーン一家"
+  },
+  {
+    "uid": 94907592,
+    "name": "帕泊papo",
+    "type": "vtuber",
+    "room": 1779919469,
+    "face": "/bfs/face/dbfe09c3e67430b77cd4888bd2c5345715490fb4.jpg",
+    "sign": "非全职个人势｜伪神小章鱼｜杂谈游戏绘画逝｜欢迎光临帕泊的人类观察室！帕泊的藏宝地：414874802 每晚九点准时见面！",
+    "group_name": ""
   },
   {
     "uid": 94928549,
@@ -30415,7 +30433,7 @@
     "name": "中中中Chun",
     "type": "vtuber",
     "room": 31061301,
-    "face": "/bfs/face/b5ec6a2256fb2bbab2dadf0d7f6d310a0afc6c7d.jpg",
+    "face": "/bfs/face/7a618b873883e67edfbee380b4b05ab882777858.jpg",
     "sign": "个人势非常喜欢胸肌的日V。商务合作请通过花火或请联系3372891775@qq.com",
     "group_name": ""
   },
@@ -51273,6 +51291,15 @@
     "group_name": ""
   },
   {
+    "uid": 1241123284,
+    "name": "木头猫saku",
+    "type": "vtuber",
+    "room": 27001212,
+    "face": "/bfs/face/ee2ea407bd3cbd70f48d27d0b0f706fda84fd264.jpg",
+    "sign": "不会配音、哼歌、游戏的杂谈不是好吃播\n直播时间：21:00-23:00/23:30（周五/六随机时长）\n木天喵小窝：243621384",
+    "group_name": ""
+  },
+  {
     "uid": 1241565217,
     "name": "雪利要睡觉",
     "type": "vtuber",
@@ -55197,6 +55224,15 @@
     "group_name": ""
   },
   {
+    "uid": 1534130412,
+    "name": "莉莉娅_lliya",
+    "type": "vtuber",
+    "room": 32575246,
+    "face": "/bfs/face/81d38ed997c214f26f26e22307ffdb01dd02283f.jpg",
+    "sign": "“爱是我们星球的止疼药”",
+    "group_name": ""
+  },
+  {
     "uid": 1535525542,
     "name": "量子少年-泽一",
     "type": "vtuber",
@@ -58252,7 +58288,7 @@
     "name": "追星辰-",
     "type": "vtuber",
     "room": 32013798,
-    "face": "/bfs/face/702b8879d45982ce718d25dbb37cca044191723c.jpg",
+    "face": "/bfs/face/8972e67eeba983c9b6adb8b46fbe214717cabf06.jpg",
     "sign": "我会披星戴月不辞万里，抛下世俗的一切奔向你 。你身上干净耀眼的少年气 ，晴朗了我少女时代所有的欢喜。",
     "group_name": ""
   },
@@ -72603,15 +72639,6 @@
     "group_name": "幻想社Fantas1A"
   },
   {
-    "uid": 3494354089936927,
-    "name": "林玉Lin_",
-    "type": "unknown",
-    "room": 27934253,
-    "face": "/bfs/face/110e6105c7c8c87ea199b46e980d7394bf321b33.jpg",
-    "sign": "您好，我是主持人林玉。小羊电视台每天中午12:00到14:00为您直播，期待您的收看！",
-    "group_name": ""
-  },
-  {
     "uid": 3494354089937852,
     "name": "墨喵ink",
     "type": "vtuber",
@@ -77985,6 +78012,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546603918985595,
+    "name": "慕阳ukI",
+    "type": "vtuber",
+    "room": 1920036571,
+    "face": "/bfs/face/fea60444b0358cb14be20d67766be9d64daffb80.jpg",
+    "sign": "是正在努力学习各种东西的魔法猫猫，想创造很多留给后来的自己看，欢迎与你相识。",
+    "group_name": ""
+  },
+  {
     "uid": 3546603944151354,
     "name": "山田心心zZ",
     "type": "vtuber",
@@ -79119,6 +79155,15 @@
     "group_name": ""
   },
   {
+    "uid": 3546666158263061,
+    "name": "甜茶酱er",
+    "type": "vtuber",
+    "room": 32622559,
+    "face": "/bfs/face/8f93868f52e64d59d369a1d3d48d904adbd93b09.jpg",
+    "sign": "直播时间20：30-0：30左右\n直播通知群：962444675\n小猫希望大人永远开心喵，爱您",
+    "group_name": ""
+  },
+  {
     "uid": 3546667099883858,
     "name": "圣魔社SeiMa",
     "type": "group",
@@ -79852,7 +79897,7 @@
     "name": "琼羽_Anny",
     "type": "vtuber",
     "room": 1996443760,
-    "face": "/bfs/face/4131d46a8ba4870fa89cb9b8c1b99fa683f484a0.jpg",
+    "face": "/bfs/face/dbf41c9b7bb667fe782505d8f8ab747bf0921657.jpg",
     "sign": "想与你共度四季，想陪伴你每个夜晚…\n日常掉落22：00-7：00",
     "group_name": ""
   },
@@ -80275,7 +80320,7 @@
     "name": "伊莱莎Ireza",
     "type": "vtuber",
     "room": 1734600400,
-    "face": "/bfs/face/91b3f0c35abb14edddb1591b3c22d6e5f9ff8a66.jpg",
+    "face": "/bfs/face/cd205f5d401f1a2ebfec05fc8d124ab991c08f4b.webp",
     "sign": "GravityS所属 | 直播通知群: 1007305982 ",
     "group_name": "GravityS Project"
   },
@@ -85199,7 +85244,7 @@
     "type": "vtuber",
     "room": 1838246719,
     "face": "/bfs/face/5dea2b05521d78972b608b46ef1b1d08dfc0d68c.jpg",
-    "sign": "漫湫尘事皆轻放，唯有相伴最情长\n因为喜欢，所以存在\n2026.10.1私皮出道",
+    "sign": "唯有相伴最情长   因为喜欢，所以存在\n2026.10.1私皮出道",
     "group_name": ""
   },
   {
