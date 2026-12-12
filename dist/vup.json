@@ -63461,6 +63461,13 @@
     "face": "/bfs/face/0f9e37a39c1c2abf7737c4cadf4da8c63f1e2b27.jpg",
     "group_name": ""
   },
+  "3546835127896855": {
+    "name": "未绫V0Rei",
+    "type": "vtuber",
+    "room": 1839144755,
+    "face": "/bfs/face/47d95b12079dce364a0667f928cad3e2fdc8f382.jpg",
+    "group_name": ""
+  },
   "3546835333417352": {
     "name": "骇零Hyrin",
     "type": "vtuber",
@@ -66380,6 +66387,13 @@
     "face": "/bfs/face/1533bf4e0f410ede0b389959c734aa32446e0630.jpg",
     "group_name": ""
   },
+  "3707044393651126": {
+    "name": "驳远Pica",
+    "type": "vtuber",
+    "room": 1900545280,
+    "face": "/bfs/face/a294b4ae59581c0ab1ca41fad0e1b559adafc06c.jpg",
+    "group_name": ""
+  },
   "3707044974561529": {
     "name": "玄色望nozomi",
     "type": "vtuber",
@@ -66539,6 +66553,13 @@
     "type": "vtuber",
     "room": 1950888733,
     "face": "/bfs/face/9955a288f32a8d088f7fc4b9a5ade77af97a6bc7.jpg",
+    "group_name": ""
+  },
+  "3747579986709818": {
+    "name": "BiGNiCO_NiCO",
+    "type": "vtuber",
+    "room": 1887753399,
+    "face": "/bfs/face/687ed0075b678e118314fb740f08a8ebd8d5e859.jpg",
     "group_name": ""
   },
   "3747580701838572": {
