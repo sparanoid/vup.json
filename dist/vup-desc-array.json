@@ -52780,7 +52780,7 @@
     "name": "兔籽鲸",
     "type": "vtuber",
     "room": 26497866,
-    "face": "/bfs/face/75bd26e705d84f1f3c81e4539ec4731ed8c7105c.jpg",
+    "face": "/bfs/face/09853f6db186ebc4e5bcccd50bb6c629aeac957a.jpg",
     "sign": "多声线  | 投稿>直播 别抄袭我..克隆羊只..",
     "group_name": ""
   },
@@ -64194,6 +64194,15 @@
     "room": 26903776,
     "face": "/bfs/face/23ac5903a137adf40f36475e290bc7992940cbc3.jpg",
     "sign": "嘻嘻嘛？不嘻嘻。",
+    "group_name": ""
+  },
+  {
+    "uid": 3461578506635886,
+    "name": "简宁_Ning",
+    "type": "vtuber",
+    "room": 1884961824,
+    "face": "/bfs/face/ee3d3044c950f0c4d69112c03e3d705f2a560033.jpg",
+    "sign": "你关注了一个很无聊的人",
     "group_name": ""
   },
   {
