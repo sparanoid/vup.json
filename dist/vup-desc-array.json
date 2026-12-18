@@ -43857,6 +43857,15 @@
     "group_name": ""
   },
   {
+    "uid": 588255869,
+    "name": "花沢Flora",
+    "type": "vtuber",
+    "room": 24879805,
+    "face": "/bfs/face/49547135b8e790fd7d2eb3d47a5ed7ea24ea473d.jpg",
+    "sign": "一株月光花 | 每周三次夜间歌杂 | 花庭开放通知群（禁言）：615565421 ",
+    "group_name": "幻想社Symphony"
+  },
+  {
     "uid": 588337193,
     "name": "夕映结社",
     "type": "group",
@@ -82248,6 +82257,15 @@
     "room": 1738161305,
     "face": "/bfs/face/4a1e297e6aefd9e486f1c5656de503a6c09ce218.jpg",
     "sign": "毕业快乐",
+    "group_name": ""
+  },
+  {
+    "uid": 3546870838200331,
+    "name": "唯汐viki",
+    "type": "vtuber",
+    "room": 1844975950,
+    "face": "/bfs/face/967c55332df28773828a1cbda490691b2070f7d2.jpg",
+    "sign": "本质啥都播一点虚拟主播  直播时间看置顶动态",
     "group_name": ""
   },
   {

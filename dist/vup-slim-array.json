@@ -34111,6 +34111,13 @@
     "group_name": ""
   },
   {
+    "uid": 588255869,
+    "name": "花沢Flora",
+    "type": "vtuber",
+    "room": 24879805,
+    "group_name": "幻想社Symphony"
+  },
+  {
     "uid": 588337193,
     "name": "夕映结社",
     "type": "group",
@@ -63970,6 +63977,13 @@
     "name": "傻妮儿_Shining",
     "type": "vtuber",
     "room": 1738161305,
+    "group_name": ""
+  },
+  {
+    "uid": 3546870838200331,
+    "name": "唯汐viki",
+    "type": "vtuber",
+    "room": 1844975950,
     "group_name": ""
   },
   {
