@@ -19456,6 +19456,14 @@
     "group_name": ""
   },
   {
+    "uid": 33353007,
+    "name": "凌子涵",
+    "type": "vtuber",
+    "room": 32345105,
+    "face": "/bfs/face/46867e8a1473a1476081a8d92d6e33d0dfeb8108.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 33398732,
     "name": "三田そにあ搬运",
     "type": "vtuber",
@@ -30933,6 +30941,14 @@
     "type": "vtuber",
     "room": 21313996,
     "face": "/bfs/face/ff91cb960a742101a6937a73592a0f90809c2455.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 401725731,
+    "name": "朔绯dir",
+    "type": "vtuber",
+    "room": 25106124,
+    "face": "/bfs/face/83e22d1606090523164e1f7813f4f68b5c5688fb.jpg",
     "group_name": ""
   },
   {
@@ -74788,7 +74804,7 @@
     "name": "阿焓Akit",
     "type": "vtuber",
     "room": 1869215717,
-    "face": "/bfs/face/8bb091d55e5f425ff132e4de2f2bb23d636eb630.jpg",
+    "face": "/bfs/face/90a8e85adefaf8d6b546eb116f32eae007b7275e.jpg",
     "group_name": ""
   },
   {
