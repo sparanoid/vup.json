@@ -35154,10 +35154,10 @@
     "group_name": ""
   },
   "628061250": {
-    "name": "汐_专踢蕾妮皮鼓_夏",
+    "name": "汐夏_旅游放松版",
     "type": "vtuber",
     "room_id": 1729697205,
-    "face": "/bfs/face/6fd3fbd02b6e541990d3324c56e50c2488016783.jpg",
+    "face": "/bfs/face/4a1095ffce0d95a805b272297a176441ecbe84cb.jpg",
     "group_name": ""
   },
   "628061724": {
@@ -37950,7 +37950,7 @@
     "name": "伊迩Eira-唱见版",
     "type": "vtuber",
     "room_id": 1779508332,
-    "face": "/bfs/face/b810c01eaa3a0233c3c989bc64e441a14855c8e7.jpg",
+    "face": "/bfs/face/46d51ea6011b9587a73ae3782fd121d48e47b914.jpg",
     "group_name": ""
   },
   "1048674855": {
@@ -40393,7 +40393,7 @@
     "name": "阿卡诺娅QiuQ",
     "type": "vtuber",
     "room_id": 23699305,
-    "face": "/bfs/face/074e2f2323ffa642a73fe63b09b71b089c0452f9.jpg",
+    "face": "/bfs/face/c57a48df965f8150a57d705bbffb301a4413d5f0.jpg",
     "group_name": ""
   },
   "1283985270": {
@@ -55240,7 +55240,7 @@
     "name": "桃欢Kirya",
     "type": "vtuber",
     "room_id": 30001199,
-    "face": "/bfs/face/c54d18070e03e13b26aaa431ea0cb0cdcb52291c.jpg",
+    "face": "/bfs/face/d820f2716dbb3cd978ef596e5ad9e5efdce6eb1b.jpg",
     "group_name": ""
   },
   "3493285706336617": {
@@ -65292,7 +65292,7 @@
     "name": "观月_y",
     "type": "vtuber",
     "room_id": 1806669740,
-    "face": "/bfs/face/6410422b8495007511bf5f7f27ac8961ca7bf852.jpg",
+    "face": "/bfs/face/cd85eea45ec507c679576b9bad84dfbd4c46c273.webp",
     "group_name": ""
   },
   "3546972466186495": {
@@ -66581,6 +66581,13 @@
     "type": "vtuber",
     "room_id": 1909968198,
     "face": "/bfs/face/6ebb343f0e8793dc921f76b023391f0782e0db94.jpg",
+    "group_name": ""
+  },
+  "3747562655845232": {
+    "name": "翠尾巴",
+    "type": "vtuber",
+    "room_id": 1975608093,
+    "face": "/bfs/face/cb59e05410f4ae080372a6c149c3431cf005bb72.jpg",
     "group_name": ""
   },
   "3747564457298856": {
