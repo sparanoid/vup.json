@@ -10167,7 +10167,7 @@
     "name": "鞋垫脏了",
     "type": "vtuber",
     "room_id": 2722428,
-    "face": "/bfs/face/a2dc6a520c5d93e2d5609e24a9b72fa9bc5a4da9.jpg",
+    "face": "/bfs/face/ecbcaac83f8108cf857f4cd21afc13e240eac3c6.jpg",
     "group_name": ""
   },
   "8531826": {
@@ -33949,6 +33949,13 @@
     "face": "/bfs/face/1458d7fb59dbb9507f3dee3cd15db4779a9357fc.jpg",
     "group_name": ""
   },
+  "578926977": {
+    "name": "沅沅yoo-许愿好运",
+    "type": "vtuber",
+    "room_id": 1992697671,
+    "face": "/bfs/face/bacc57e00d5c362a2bdf0ff8ce97643f820434f1.jpg",
+    "group_name": ""
+  },
   "579861015": {
     "name": "君士坦丁-欧乌米Oumi",
     "type": "vtuber",
@@ -52769,7 +52776,7 @@
     "name": "莓狸猫-sk",
     "type": "vtuber",
     "room_id": 27187891,
-    "face": "/bfs/face/122d43eb4d3781c9a43e54615aa59915825698b1.jpg",
+    "face": "/bfs/face/a8ef39c4e1be657dca65c43db92cbc7bbbb25698.jpg",
     "group_name": ""
   },
   "3493138389797609": {
@@ -66462,6 +66469,13 @@
     "type": "vtuber",
     "room_id": 1703955312,
     "face": "/bfs/face/a73e86ba51bdf29da03c5ec71aa27a66591905d2.jpg",
+    "group_name": ""
+  },
+  "3707048264993430": {
+    "name": "二月_Official",
+    "type": "vtuber",
+    "room_id": 1944724497,
+    "face": "/bfs/face/9e540adff879af7b13a5c8732cda9ee925c6d52a.jpg",
     "group_name": ""
   },
   "3707048625703882": {
