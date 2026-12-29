@@ -52127,6 +52127,12 @@
     "room": 32170410,
     "group_name": ""
   },
+  "3546610466294509": {
+    "name": "鹿彼_Ruby",
+    "type": "vtuber",
+    "room": 31823684,
+    "group_name": ""
+  },
   "3546610969610825": {
     "name": "时月Tsuki",
     "type": "vtuber",
@@ -54402,7 +54408,7 @@
     "group_name": ""
   },
   "3546832527427588": {
-    "name": "祝予和唤鱼-twikoi",
+    "name": "祝予和唤狗-twikoi",
     "type": "vtuber",
     "room": 1734608839,
     "group_name": ""
@@ -56765,6 +56771,12 @@
     "room": 1700652157,
     "group_name": "幻想社Symphony"
   },
+  "3707011692759863": {
+    "name": "歌猫力mori",
+    "type": "vtuber",
+    "room": 1851405852,
+    "group_name": ""
+  },
   "3707013135600076": {
     "name": "雾山雨Ameya",
     "type": "vtuber",
@@ -57118,6 +57130,12 @@
     "type": "vtuber",
     "room": 0,
     "group_name": "hololive DEV_IS FLOW GLOW"
+  },
+  "3747571413552436": {
+    "name": "叶妍Ayan",
+    "type": "vtuber",
+    "room": 1701288639,
+    "group_name": "星彩学园"
   },
   "3747575433792411": {
     "name": "夜羽音瑠奈",

@@ -12449,7 +12449,7 @@
     "name": "-長樂-Rinnya",
     "type": "vtuber",
     "room": 893591,
-    "face": "/bfs/face/4814973f66304757ad82b3c6d9d595a03a66f87d.jpg",
+    "face": "/bfs/face/d0203bca9939458a28e6a12afdcb5b51c2e7f8e0.jpg",
     "group_name": ""
   },
   "13201098": {
@@ -24139,7 +24139,7 @@
     "name": "盆栽胡萝北FM",
     "type": "vtuber",
     "room": 30198500,
-    "face": "/bfs/face/035e4558090109f0068ffa79ca4379ab73ab4d98.jpg",
+    "face": "/bfs/face/d5e16bd2b82cda7b02795837ccdf0fe59d545c6d.jpg",
     "group_name": "冬日之家Ultra（北立交桥）"
   },
   "324807706": {
@@ -29984,7 +29984,7 @@
     "name": "暮雨_Rainie",
     "type": "vtuber",
     "room": 24569855,
-    "face": "/bfs/face/a52f9dccf9540b59481ff50671713aa7633bfb57.jpg",
+    "face": "/bfs/face/bc578ddabc726d279b1a8e9dbca87e239d5d7b6d.jpg",
     "group_name": "叙事者网络Project"
   },
   "472239571": {
@@ -57585,7 +57585,7 @@
     "name": "灵炘Xin",
     "type": "vtuber",
     "room": 1840171442,
-    "face": "/bfs/face/30f1fb25db008708e636217b1e72175f32a053ba.jpg",
+    "face": "/bfs/face/db81371d25d7e7eda79c838991a48c982cd19fec.jpg",
     "group_name": ""
   },
   "3494369449478245": {
@@ -60815,6 +60815,13 @@
     "face": "/bfs/face/8d56fd512c4a28e7c90999fcb2e9d2248ce7c6c1.jpg",
     "group_name": ""
   },
+  "3546610466294509": {
+    "name": "鹿彼_Ruby",
+    "type": "vtuber",
+    "room": 31823684,
+    "face": "/bfs/face/b4de3faa6a131a3b311bee78bab078a78c7991e7.jpg",
+    "group_name": ""
+  },
   "3546610969610825": {
     "name": "时月Tsuki",
     "type": "vtuber",
@@ -63469,7 +63476,7 @@
     "group_name": ""
   },
   "3546832527427588": {
-    "name": "祝予和唤鱼-twikoi",
+    "name": "祝予和唤狗-twikoi",
     "type": "vtuber",
     "room": 1734608839,
     "face": "/bfs/face/3559c6345fcf61afddde8aaeac81eb7bea697d87.jpg",
@@ -66226,6 +66233,13 @@
     "face": "/bfs/face/65f2810c8354b42a57567c796241f12201854bc4.jpg",
     "group_name": "幻想社Symphony"
   },
+  "3707011692759863": {
+    "name": "歌猫力mori",
+    "type": "vtuber",
+    "room": 1851405852,
+    "face": "/bfs/face/c6c4055481e42184d30100e23ee271ce72b9e00a.jpg",
+    "group_name": ""
+  },
   "3707013135600076": {
     "name": "雾山雨Ameya",
     "type": "vtuber",
@@ -66580,7 +66594,7 @@
     "name": "艾莉娅_Liya",
     "type": "vtuber",
     "room": 1936491652,
-    "face": "/bfs/face/327f8b11a7c1d19a498d6802627b6a42b9c6ab7f.jpg",
+    "face": "/bfs/face/a9946c309536a44aa842a54139c5b979144b7454.jpg",
     "group_name": ""
   },
   "3747557769481831": {
@@ -66638,6 +66652,13 @@
     "room": 0,
     "face": "/bfs/face/19442f9e47c17ea765998c44f9a4712e3e3f8c60.jpg",
     "group_name": "hololive DEV_IS FLOW GLOW"
+  },
+  "3747571413552436": {
+    "name": "叶妍Ayan",
+    "type": "vtuber",
+    "room": 1701288639,
+    "face": "/bfs/face/fba34a35d4fae2c12a014ab56de386463f82e8e3.jpg",
+    "group_name": "星彩学园"
   },
   "3747575433792411": {
     "name": "夜羽音瑠奈",
