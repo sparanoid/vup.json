@@ -41020,6 +41020,13 @@
     "group_name": ""
   },
   {
+    "uid": 1353427874,
+    "name": "池野原Hara",
+    "type": "vtuber",
+    "room": 1753882899,
+    "group_name": "VirtuaReal"
+  },
+  {
     "uid": 1354106821,
     "name": "夏野铃铃",
     "type": "vtuber",
@@ -48447,6 +48454,13 @@
     "group_name": ""
   },
   {
+    "uid": 2060951902,
+    "name": "白石真Makoto",
+    "type": "vtuber",
+    "room": 1753880566,
+    "group_name": "VirtuaReal"
+  },
+  {
     "uid": 2063005265,
     "name": "伽罗厄_Galloe",
     "type": "vtuber",
@@ -48762,6 +48776,13 @@
     "group_name": ""
   },
   {
+    "uid": 2089290293,
+    "name": "灯久Tokyu",
+    "type": "vtuber",
+    "room": 1873642296,
+    "group_name": "VirtuaReal"
+  },
+  {
     "uid": 2089433778,
     "name": "小夜yelora",
     "type": "vtuber",
@@ -48984,6 +49005,13 @@
     "type": "vtuber",
     "room": 22846258,
     "group_name": "Palette"
+  },
+  {
+    "uid": 2104338047,
+    "name": "凛凛奈Nana",
+    "type": "vtuber",
+    "room": 1873644180,
+    "group_name": "VirtuaReal"
   },
   {
     "uid": 2105360907,
@@ -49508,13 +49536,6 @@
     "name": "Mico酱在摸鱼",
     "type": "vtuber",
     "room": 25514861,
-    "group_name": ""
-  },
-  {
-    "uid": 3461563751074682,
-    "name": "由纪南",
-    "type": "vtuber",
-    "room": 25699229,
     "group_name": ""
   },
   {

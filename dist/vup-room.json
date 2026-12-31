@@ -41019,6 +41019,13 @@
     "face": "/bfs/face/28f5c66e9a0a3833b354884d18efb6c55a3e8ee9.jpg",
     "group_name": ""
   },
+  "1353427874": {
+    "name": "池野原Hara",
+    "type": "vtuber",
+    "room_id": 1753882899,
+    "face": "/bfs/face/09945b761c04dbc1c63a23a434c063d0e65c862a.jpg",
+    "group_name": "VirtuaReal"
+  },
   "1354106821": {
     "name": "夏野铃铃",
     "type": "vtuber",
@@ -48446,6 +48453,13 @@
     "face": "/bfs/face/f65e3370ceaefdad55ec79e7a2f4d874d6ce4406.jpg",
     "group_name": ""
   },
+  "2060951902": {
+    "name": "白石真Makoto",
+    "type": "vtuber",
+    "room_id": 1753880566,
+    "face": "/bfs/face/a19a6a98c28baa0c52a731b49ab0a00ec4c96be6.jpg",
+    "group_name": "VirtuaReal"
+  },
   "2063005265": {
     "name": "伽罗厄_Galloe",
     "type": "vtuber",
@@ -48761,6 +48775,13 @@
     "face": "/bfs/face/41fe38f9fd145fc1c53b9b565e618e62b201a26d.jpg",
     "group_name": ""
   },
+  "2089290293": {
+    "name": "灯久Tokyu",
+    "type": "vtuber",
+    "room_id": 1873642296,
+    "face": "/bfs/face/c07d3418331d8ab5878ad534d7863836c182ba41.jpg",
+    "group_name": "VirtuaReal"
+  },
   "2089433778": {
     "name": "小夜yelora",
     "type": "vtuber",
@@ -48984,6 +49005,13 @@
     "room_id": 22846258,
     "face": "/bfs/face/bc432d9a5b7c8f160ea5c05a676d8f2f37a906a2.jpg",
     "group_name": "Palette"
+  },
+  "2104338047": {
+    "name": "凛凛奈Nana",
+    "type": "vtuber",
+    "room_id": 1873644180,
+    "face": "/bfs/face/fab0d091d7666386b8604f648523375418cba7d6.jpg",
+    "group_name": "VirtuaReal"
   },
   "2105360907": {
     "name": "云意YUNE",
@@ -49508,13 +49536,6 @@
     "type": "vtuber",
     "room_id": 25514861,
     "face": "/bfs/face/30a5653d988c11e5e2a4f0a1dc5b81b02437115e.jpg",
-    "group_name": ""
-  },
-  "3461563751074682": {
-    "name": "由纪南",
-    "type": "vtuber",
-    "room_id": 25699229,
-    "face": "/bfs/face/489d2c69af38be300a9f050512e9c57a80712194.jpg",
     "group_name": ""
   },
   "3461563816085651": {
