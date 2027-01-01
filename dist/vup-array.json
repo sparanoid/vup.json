@@ -1276,7 +1276,7 @@
     "name": "夜羽晚空",
     "type": "vtuber",
     "room": 24350,
-    "face": "/bfs/face/e93057a2ae5f5dc9fbd6a48b0b99d57d92f8c686.jpg",
+    "face": "/bfs/face/e1191eb7faaa3f0d7f4a00b536fdffd53e105c7c.jpg",
     "group_name": ""
   },
   {
@@ -1769,7 +1769,7 @@
   },
   {
     "uid": 428523,
-    "name": "星至Channel",
+    "name": "梦游的星至",
     "type": "vtuber",
     "room": 1211827,
     "face": "/bfs/face/8493a0b8cb1cb24b4fd1a174311778db37492fac.jpg",
@@ -27173,14 +27173,6 @@
     "type": "vtuber",
     "room": 10478605,
     "face": "/bfs/face/e4f576d88451286f97df1ee73d2c6fbb0cd08a65.jpg",
-    "group_name": ""
-  },
-  {
-    "uid": 314451660,
-    "name": "阳光开朗大马男-",
-    "type": "vtuber",
-    "room": 27715785,
-    "face": "/bfs/face/6f4c8d25025f0c8cf7130014ab35718ce82d3e2f.jpg",
     "group_name": ""
   },
   {
@@ -73028,7 +73020,7 @@
     "name": "星彩学园",
     "type": "group",
     "room": 1833449398,
-    "face": "/bfs/face/72142330571960e477141337275651b6e264d3a8.jpg",
+    "face": "/bfs/face/8ccc0e90204813bff8918af5e998181c8b9e48f8.jpg",
     "group_name": ""
   },
   {
