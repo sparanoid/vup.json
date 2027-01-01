@@ -15184,6 +15184,14 @@
     "group_name": ""
   },
   {
+    "uid": 15095091,
+    "name": "咒棉夜夜_",
+    "type": "vtuber",
+    "room": 9311267,
+    "face": "/bfs/face/a20694b89eb0baa2366f54d6e0bb3d777c6b2b45.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 15097846,
     "name": "小丸Official",
     "type": "vtuber",
@@ -25630,6 +25638,14 @@
     "room": 21681228,
     "face": "/bfs/face/60504f2c4baa06fe4d838bb86a5428ac8f05c0af.jpg",
     "group_name": "童猫会"
+  },
+  {
+    "uid": 247707919,
+    "name": "粤野兔Moon",
+    "type": "vtuber",
+    "room": 1746175769,
+    "face": "/bfs/face/064e9b4ea4f8b7602c09e618dc236734536a136d.jpg",
+    "group_name": ""
   },
   {
     "uid": 247765047,
@@ -57480,6 +57496,14 @@
     "group_name": ""
   },
   {
+    "uid": 3493077599652761,
+    "name": "深月_ShinTsuki",
+    "type": "vtuber",
+    "room": 1945808878,
+    "face": "/bfs/face/0eb61eb5ba11bff93ac3f377f12a88c5e1d9b232.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3493077958265235,
     "name": "CandyPink乔弥亚纳",
     "type": "vtuber",
@@ -65069,6 +65093,14 @@
     "type": "vtuber",
     "room": 30096868,
     "face": "/bfs/face/e3ef3a4fdfc3d7edb6b2970cf8342d119fe7f527.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3494359219571536,
+    "name": "西柚yuzie",
+    "type": "vtuber",
+    "room": 1791504214,
+    "face": "/bfs/face/d3c8df3147d8d069053995f1c4bc1a6425cc9348.jpg",
     "group_name": ""
   },
   {
@@ -75008,6 +75040,14 @@
     "group_name": ""
   },
   {
+    "uid": 3690982314871145,
+    "name": "九司司",
+    "type": "vtuber",
+    "room": 1783351037,
+    "face": "/bfs/face/485aa62b362a650f6178878e9334add8ec898aa0.jpg",
+    "group_name": ""
+  },
+  {
     "uid": 3690982660901802,
     "name": "林粟月sky",
     "type": "vtuber",
@@ -75373,6 +75413,14 @@
     "type": "vtuber",
     "room": 1933488812,
     "face": "/bfs/face/b86ebc388cd6337a18efea11bc899185fde98a95.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 3706946513275601,
+    "name": "栗卡Ria",
+    "type": "vtuber",
+    "room": 1905058347,
+    "face": "/bfs/face/49679207b0d927bb1daa7483907d6889bd2219db.jpg",
     "group_name": ""
   },
   {
