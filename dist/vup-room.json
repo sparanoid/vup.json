@@ -23568,13 +23568,6 @@
     "face": "/bfs/face/7cb90e8077608ff4f1a70cbc8220ceeabc96ab96.jpg",
     "group_name": "NornsProject"
   },
-  "300400522": {
-    "name": "千寻Official",
-    "type": "vtuber",
-    "room_id": 27878239,
-    "face": "/bfs/face/5411c3cb3c00df41a5f492e49c6a5252300ed855.webp",
-    "group_name": ""
-  },
   "300759827": {
     "name": "尾铃字幕组",
     "type": "vtuber",
@@ -42532,7 +42525,7 @@
     "group_name": "神楽组"
   },
   "1490913260": {
-    "name": "小野sakuya-四十五冠",
+    "name": "小野sakuya",
     "type": "vtuber",
     "room_id": 1771407259,
     "face": "/bfs/face/299b9587254f1c164fe992cb0d1bfa2343f2eb63.jpg",
@@ -57319,7 +57312,7 @@
     "name": "温以泠",
     "type": "vtuber",
     "room_id": 30118851,
-    "face": "/bfs/face/7a1b1d82830fc32c3d5f0f80bd87f0600254106e.webp",
+    "face": "/bfs/face/557b218c01e09c4a6d52874f8e1d934c6832e4b5.jpg",
     "group_name": ""
   },
   "3494365169190991": {
@@ -57732,7 +57725,7 @@
     "name": "呜宝",
     "type": "vtuber",
     "room_id": 30195860,
-    "face": "/bfs/face/acc0edecc5c560dbb3391728e4bbf83fd609cd6e.jpg",
+    "face": "/bfs/face/a9007d4819a4cfdb3968e48fc540e077e96867e7.jpg",
     "group_name": ""
   },
   "3494370550483765": {
@@ -61922,7 +61915,7 @@
     "group_name": ""
   },
   "3546692473326378": {
-    "name": "妤鱼yuyu_",
+    "name": "妤鱼yuyu",
     "type": "vtuber",
     "room_id": 1768081069,
     "face": "/bfs/face/a76a7f4ac2b79810214d5a10089df3fb3458a6b5.jpg",
@@ -65159,7 +65152,7 @@
     "name": "库卡kuki",
     "type": "vtuber",
     "room_id": 1828676195,
-    "face": "/bfs/face/6e0e960647afe165bb21a5613e781cb086baed90.jpg",
+    "face": "/bfs/face/d833877bcebb9b951d75f8c357f78f12c4620820.jpg",
     "group_name": "GravityS Project"
   },
   "3546956689312602": {
