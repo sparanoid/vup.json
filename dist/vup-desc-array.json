@@ -34888,8 +34888,8 @@
     "name": "赫卡特Hecate",
     "type": "vtuber",
     "room": 27266811,
-    "face": "/bfs/face/fcf6bc19f40e3acd44df11094817695acc87b967.jpg",
-    "sign": "阴郁的幽默",
+    "face": "/bfs/face/655a190c214084384858b208649b6450ea34111f.jpg",
+    "sign": "",
     "group_name": ""
   },
   {
@@ -35169,6 +35169,15 @@
     "room": 25440429,
     "face": "/bfs/face/ed9da310119a5e78bbd8d2b75c679a334562c5f0.jpg",
     "sign": "直播时间：早上10:00，晚上21:00",
+    "group_name": ""
+  },
+  {
+    "uid": 406014614,
+    "name": "神秘少女桑",
+    "type": "vtuber",
+    "room": 1943673017,
+    "face": "/bfs/face/5c6494a635968c2d0b486f3c8f94238fb5de17f7.jpg",
+    "sign": "把美好留在二次元\n全职虚拟主播\n你们的肯定是我最大的动力\n直播内容：杂谈歌势or抽象 配音\n永远积极阳光热爱生活\n小窝：1078840852",
     "group_name": ""
   },
   {
@@ -79295,7 +79304,7 @@
     "type": "vtuber",
     "room": 32614979,
     "face": "/bfs/face/309b937c961476ec8e816a12c2f60e46e3840a28.jpg",
-    "sign": "希望读到这句话的人永远开心",
+    "sign": "允许一切发生",
     "group_name": ""
   },
   {

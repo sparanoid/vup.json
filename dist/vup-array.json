@@ -31012,7 +31012,7 @@
     "name": "赫卡特Hecate",
     "type": "vtuber",
     "room": 27266811,
-    "face": "/bfs/face/fcf6bc19f40e3acd44df11094817695acc87b967.jpg",
+    "face": "/bfs/face/655a190c214084384858b208649b6450ea34111f.jpg",
     "group_name": ""
   },
   {
@@ -31261,6 +31261,14 @@
     "type": "vtuber",
     "room": 25440429,
     "face": "/bfs/face/ed9da310119a5e78bbd8d2b75c679a334562c5f0.jpg",
+    "group_name": ""
+  },
+  {
+    "uid": 406014614,
+    "name": "神秘少女桑",
+    "type": "vtuber",
+    "room": 1943673017,
+    "face": "/bfs/face/5c6494a635968c2d0b486f3c8f94238fb5de17f7.jpg",
     "group_name": ""
   },
   {
